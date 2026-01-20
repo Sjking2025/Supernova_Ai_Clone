@@ -1,0 +1,607 @@
+[
+    {
+        "id": "greeting_001",
+        "level": "beginner",
+        "category": "greetings",
+        "order": 1,
+        "title_tamil": "வணக்கம் சொல்வது",
+        "title_english": "Basic Greetings",
+        "icon": "👋",
+        "estimated_time": 10,
+        "introduction_tamil": "இந்த பாடத்தில் நாம் ஆங்கிலத்தில் வணக்கம் சொல்வது எப்படி என்று கற்றுக்கொள்வோம். வணக்கம் சொல்வது மிக முக்கியம் - இது நல்ல முதல் impression உருவாக்கும்.",
+        "vocabulary": [
+            {
+                "id": "word_001",
+                "tamil": "வணக்கம்",
+                "english": "Hello",
+                "pronunciation": "heh-LOH",
+                "example_tamil": "நண்பனைப் பார்க்கும்போது 'Hello' சொல்",
+                "example_english": "Hello! How are you?"
+            },
+            {
+                "id": "word_002",
+                "tamil": "காலை வணக்கம்",
+                "english": "Good morning",
+                "pronunciation": "gud MOR-ning",
+                "example_tamil": "காலை 12 மணி வரை பயன்படுத்தவும்",
+                "example_english": "Good morning, teacher!"
+            },
+            {
+                "id": "word_003",
+                "tamil": "மதிய வணக்கம்",
+                "english": "Good afternoon",
+                "pronunciation": "gud af-ter-NOON",
+                "example_tamil": "12 மணி முதல் 5 மணி வரை பயன்படுத்தவும்",
+                "example_english": "Good afternoon, everyone!"
+            },
+            {
+                "id": "word_004",
+                "tamil": "மாலை வணக்கம்",
+                "english": "Good evening",
+                "pronunciation": "gud EEV-ning",
+                "example_tamil": "மாலை 5 மணிக்கு பிறகு பயன்படுத்தவும்",
+                "example_english": "Good evening, sir!"
+            },
+            {
+                "id": "word_005",
+                "tamil": "இரவு வணக்கம்",
+                "english": "Good night",
+                "pronunciation": "gud NAIT",
+                "example_tamil": "தூங்கப் போகும் முன் சொல்லவும்",
+                "example_english": "Good night! Sweet dreams!"
+            }
+        ],
+        "dialogue": {
+            "scenario_tamil": "பள்ளியில் ஆசிரியரை சந்திக்கிறீர்கள்",
+            "scenario_english": "Meeting your teacher at school",
+            "exchanges": [
+                {
+                    "speaker": "Student",
+                    "english": "Good morning, teacher!",
+                    "tamil": "காலை வணக்கம் ஆசிரியரே!"
+                },
+                {
+                    "speaker": "Teacher",
+                    "english": "Good morning! How are you today?",
+                    "tamil": "காலை வணக்கம்! இன்று எப்படி இருக்கிறாய்?"
+                },
+                {
+                    "speaker": "Student",
+                    "english": "I am fine, thank you!",
+                    "tamil": "நான் நலமாக இருக்கிறேன், நன்றி!"
+                }
+            ]
+        },
+        "practice": [
+            {
+                "type": "multiple_choice",
+                "question_tamil": "காலை 10 மணிக்கு என்ன சொல்வீர்கள்?",
+                "question_english": "What would you say at 10 AM?",
+                "options": [
+                    "Good morning",
+                    "Good evening",
+                    "Good night"
+                ],
+                "correct": 0,
+                "explanation_tamil": "காலை 12 மணி வரை 'Good morning' பயன்படுத்தவும்"
+            },
+            {
+                "type": "multiple_choice",
+                "question_tamil": "மாலை 6 மணிக்கு என்ன சொல்வீர்கள்?",
+                "question_english": "What would you say at 6 PM?",
+                "options": [
+                    "Good morning",
+                    "Good afternoon",
+                    "Good evening"
+                ],
+                "correct": 2,
+                "explanation_tamil": "மாலை 5 மணிக்கு பிறகு 'Good evening' பயன்படுத்தவும்"
+            },
+            {
+                "type": "fill_blank",
+                "question_tamil": "தூங்கப் போகும் முன் என்ன சொல்வீர்கள்?",
+                "sentence": "Good ___!",
+                "answer": "night",
+                "hint_tamil": "இரவு = night"
+            },
+            {
+                "type": "speaking",
+                "instruction_tamil": "இதை சத்தமாக சொல்லுங்கள்",
+                "phrase": "Good morning! How are you?",
+                "pronunciation_guide": "gud MOR-ning! hau aar yoo?"
+            }
+        ],
+        "tips": [
+            {
+                "type": "cultural",
+                "tamil": "ஆங்கிலத்தில் நேரத்திற்கு ஏற்ற வணக்கம் சொல்வது முக்கியம்",
+                "english": "In English, using time-appropriate greetings is important"
+            },
+            {
+                "type": "pronunciation",
+                "tamil": "'Good' வை 'கூட்' என்று உச்சரிக்க வேண்டாம். 'குட்' என்று சொல்லுங்கள்",
+                "english": "Don't pronounce 'Good' as 'கூட்'. Say 'gud'"
+            }
+        ],
+        "next_lesson": "greeting_002"
+    },
+    {
+        "id": "greeting_002",
+        "level": "beginner",
+        "category": "greetings",
+        "order": 2,
+        "title_tamil": "எப்படி இருக்கிறீர்கள்?",
+        "title_english": "How Are You?",
+        "icon": "😊",
+        "estimated_time": 10,
+        "introduction_tamil": "வணக்கம் சொன்ன பிறகு, 'எப்படி இருக்கிறீர்கள்?' என்று கேட்பது நல்ல பழக்கம். இந்த பாடத்தில் அதை கற்றுக்கொள்வோம்.",
+        "vocabulary": [
+            {
+                "id": "word_006",
+                "tamil": "எப்படி இருக்கிறீர்கள்?",
+                "english": "How are you?",
+                "pronunciation": "hau aar YOO",
+                "example_tamil": "யாரையும் சந்திக்கும்போது கேளுங்கள்",
+                "example_english": "Hello! How are you?"
+            },
+            {
+                "id": "word_007",
+                "tamil": "நான் நலமாக இருக்கிறேன்",
+                "english": "I am fine",
+                "pronunciation": "ai am FAIN",
+                "example_tamil": "நலமாக இருக்கும்போது பயன்படுத்தவும்",
+                "example_english": "I am fine, thank you!"
+            },
+            {
+                "id": "word_008",
+                "tamil": "நான் நன்றாக இருக்கிறேன்",
+                "english": "I am good",
+                "pronunciation": "ai am GUD",
+                "example_tamil": "'Fine' க்கு பதில் 'Good' பயன்படுத்தலாம்",
+                "example_english": "I am good, how about you?"
+            },
+            {
+                "id": "word_009",
+                "tamil": "நன்றி",
+                "english": "Thank you",
+                "pronunciation": "THANK yoo",
+                "example_tamil": "நன்றி சொல்ல பயன்படுத்தவும்",
+                "example_english": "I am fine, thank you!"
+            },
+            {
+                "id": "word_010",
+                "tamil": "நீங்கள் எப்படி?",
+                "english": "How about you?",
+                "pronunciation": "hau a-BAUT yoo",
+                "example_tamil": "திரும்ப கேட்க பயன்படுத்தவும்",
+                "example_english": "I am fine. How about you?"
+            }
+        ],
+        "dialogue": {
+            "scenario_tamil": "நண்பரை சந்திக்கிறீர்கள்",
+            "scenario_english": "Meeting a friend",
+            "exchanges": [
+                {
+                    "speaker": "You",
+                    "english": "Hi! How are you?",
+                    "tamil": "வணக்கம்! எப்படி இருக்கிறாய்?"
+                },
+                {
+                    "speaker": "Friend",
+                    "english": "I am fine, thank you. How about you?",
+                    "tamil": "நான் நலமாக இருக்கிறேன், நன்றி. நீ எப்படி?"
+                },
+                {
+                    "speaker": "You",
+                    "english": "I am good too!",
+                    "tamil": "நானும் நன்றாக இருக்கிறேன்!"
+                }
+            ]
+        },
+        "practice": [
+            {
+                "type": "multiple_choice",
+                "question_tamil": "'நான் நலமாக இருக்கிறேன்' என்று ஆங்கிலத்தில் என்ன சொல்வீர்கள்?",
+                "question_english": "How do you say 'நான் நலமாக இருக்கிறேன்' in English?",
+                "options": [
+                    "I am fine",
+                    "I am going",
+                    "I am eating"
+                ],
+                "correct": 0,
+                "explanation_tamil": "'நலமாக இருக்கிறேன்' = 'I am fine'"
+            },
+            {
+                "type": "fill_blank",
+                "question_tamil": "வெற்றிடத்தை நிரப்புங்கள்",
+                "sentence": "How ___ you?",
+                "answer": "are",
+                "hint_tamil": "'You' உடன் 'are' வரும்"
+            },
+            {
+                "type": "speaking",
+                "instruction_tamil": "இதை சத்தமாக சொல்லுங்கள்",
+                "phrase": "I am fine, thank you! How about you?",
+                "pronunciation_guide": "ai am fain, thank yoo! hau a-baut yoo?"
+            }
+        ],
+        "tips": [
+            {
+                "type": "cultural",
+                "tamil": "'How are you?' என்பது உண்மையிலேயே உடல்நிலை பற்றி கேட்பது அல்ல - இது ஒரு வணக்க முறை",
+                "english": "'How are you?' is often just a greeting, not a real health inquiry"
+            }
+        ],
+        "next_lesson": "greeting_003"
+    },
+    {
+        "id": "greeting_003",
+        "level": "beginner",
+        "category": "greetings",
+        "order": 3,
+        "title_tamil": "விடைபெறுதல்",
+        "title_english": "Saying Goodbye",
+        "icon": "👋",
+        "estimated_time": 8,
+        "introduction_tamil": "உரையாடலை முடிக்கும்போது சொல்ல வேண்டிய விடைபெறுதல் சொற்களை கற்றுக்கொள்வோம்.",
+        "vocabulary": [
+            {
+                "id": "word_011",
+                "tamil": "பைபை",
+                "english": "Bye",
+                "pronunciation": "bai",
+                "example_tamil": "நண்பர்களிடம் சொல்லலாம்",
+                "example_english": "Bye! See you!"
+            },
+            {
+                "id": "word_012",
+                "tamil": "குட்பை",
+                "english": "Goodbye",
+                "pronunciation": "gud-BAI",
+                "example_tamil": "மரியாதையான விடைபெறுதல்",
+                "example_english": "Goodbye, sir!"
+            },
+            {
+                "id": "word_013",
+                "tamil": "பிறகு பார்ப்போம்",
+                "english": "See you later",
+                "pronunciation": "see yoo LAY-ter",
+                "example_tamil": "மீண்டும் சந்திக்கும்போது பயன்படுத்தவும்",
+                "example_english": "See you later!"
+            },
+            {
+                "id": "word_014",
+                "tamil": "நாளை பார்ப்போம்",
+                "english": "See you tomorrow",
+                "pronunciation": "see yoo tuh-MO-roh",
+                "example_tamil": "நாளை சந்திக்கும்போது பயன்படுத்தவும்",
+                "example_english": "Bye! See you tomorrow!"
+            },
+            {
+                "id": "word_015",
+                "tamil": "கவனமாக செல்லுங்கள்",
+                "english": "Take care",
+                "pronunciation": "tayk KAIR",
+                "example_tamil": "அன்பான விடைபெறுதல்",
+                "example_english": "Goodbye! Take care!"
+            }
+        ],
+        "dialogue": {
+            "scenario_tamil": "பள்ளி முடிந்து நண்பனிடம் விடைபெறுதல்",
+            "scenario_english": "Saying goodbye to a friend after school",
+            "exchanges": [
+                {
+                    "speaker": "You",
+                    "english": "School is over. I have to go now.",
+                    "tamil": "பள்ளி முடிந்தது. நான் இப்போது போக வேண்டும்."
+                },
+                {
+                    "speaker": "Friend",
+                    "english": "Okay! See you tomorrow!",
+                    "tamil": "சரி! நாளை பார்ப்போம்!"
+                },
+                {
+                    "speaker": "You",
+                    "english": "Bye! Take care!",
+                    "tamil": "பைபை! கவனமாக செல்!"
+                }
+            ]
+        },
+        "practice": [
+            {
+                "type": "multiple_choice",
+                "question_tamil": "நாளை மீண்டும் சந்திக்கும்போது என்ன சொல்வீர்கள்?",
+                "question_english": "What do you say when you'll meet again tomorrow?",
+                "options": [
+                    "See you tomorrow",
+                    "Good morning",
+                    "Thank you"
+                ],
+                "correct": 0,
+                "explanation_tamil": "'See you tomorrow' = நாளை பார்ப்போம்"
+            },
+            {
+                "type": "speaking",
+                "instruction_tamil": "இதை சத்தமாக சொல்லுங்கள்",
+                "phrase": "Goodbye! Take care! See you later!",
+                "pronunciation_guide": "gud-bai! tayk kair! see yoo lay-ter!"
+            }
+        ],
+        "tips": [
+            {
+                "type": "cultural",
+                "tamil": "'Bye' என்பது நண்பர்களுக்கு. 'Goodbye' என்பது மரியாதையான சூழ்நிலைகளில் பயன்படுத்தவும்",
+                "english": "'Bye' is casual for friends. 'Goodbye' is more formal"
+            }
+        ],
+        "next_lesson": "intro_001"
+    },
+    {
+        "id": "intro_001",
+        "level": "beginner",
+        "category": "introduction",
+        "order": 4,
+        "title_tamil": "என்னைப் பற்றி",
+        "title_english": "About Me - Self Introduction",
+        "icon": "🙋",
+        "estimated_time": 12,
+        "introduction_tamil": "உங்களை அறிமுகப்படுத்திக்கொள்வது மிக முக்கியம். இந்த பாடத்தில் உங்கள் பெயர், வயது, ஊர் பற்றி சொல்ல கற்றுக்கொள்வோம்.",
+        "vocabulary": [
+            {
+                "id": "word_016",
+                "tamil": "என் பெயர்",
+                "english": "My name is",
+                "pronunciation": "mai naym iz",
+                "example_tamil": "உங்கள் பெயரை சொல்ல பயன்படுத்தவும்",
+                "example_english": "My name is Ravi."
+            },
+            {
+                "id": "word_017",
+                "tamil": "நான்",
+                "english": "I am",
+                "pronunciation": "ai am",
+                "example_tamil": "உங்களைப் பற்றி சொல்ல பயன்படுத்தவும்",
+                "example_english": "I am a student."
+            },
+            {
+                "id": "word_018",
+                "tamil": "வயது",
+                "english": "years old",
+                "pronunciation": "yeerz ohld",
+                "example_tamil": "வயது சொல்ல பயன்படுத்தவும்",
+                "example_english": "I am 15 years old."
+            },
+            {
+                "id": "word_019",
+                "tamil": "நான் ... இருந்து வருகிறேன்",
+                "english": "I am from",
+                "pronunciation": "ai am from",
+                "example_tamil": "ஊர் சொல்ல பயன்படுத்தவும்",
+                "example_english": "I am from Chennai."
+            },
+            {
+                "id": "word_020",
+                "tamil": "மாணவன்/மாணவி",
+                "english": "student",
+                "pronunciation": "STOO-dent",
+                "example_tamil": "படிக்கும் நபர்",
+                "example_english": "I am a student."
+            }
+        ],
+        "dialogue": {
+            "scenario_tamil": "புதிய நபரிடம் உங்களை அறிமுகப்படுத்திக்கொள்ளுதல்",
+            "scenario_english": "Introducing yourself to a new person",
+            "exchanges": [
+                {
+                    "speaker": "New Person",
+                    "english": "Hello! What is your name?",
+                    "tamil": "வணக்கம்! உங்கள் பெயர் என்ன?"
+                },
+                {
+                    "speaker": "You",
+                    "english": "Hello! My name is [Your Name]. I am 15 years old.",
+                    "tamil": "வணக்கம்! என் பெயர் [உங்கள் பெயர்]. எனக்கு 15 வயது."
+                },
+                {
+                    "speaker": "You",
+                    "english": "I am from Chennai. I am a student.",
+                    "tamil": "நான் சென்னையிலிருந்து வருகிறேன். நான் ஒரு மாணவன்."
+                },
+                {
+                    "speaker": "New Person",
+                    "english": "Nice to meet you!",
+                    "tamil": "உங்களை சந்தித்ததில் மகிழ்ச்சி!"
+                }
+            ]
+        },
+        "practice": [
+            {
+                "type": "fill_blank",
+                "question_tamil": "உங்கள் பெயரை சொல்லுங்கள்",
+                "sentence": "My ___ is Priya.",
+                "answer": "name",
+                "hint_tamil": "பெயர் = name"
+            },
+            {
+                "type": "multiple_choice",
+                "question_tamil": "'நான் ஒரு மாணவன்' என்று ஆங்கிலத்தில் என்ன சொல்வீர்கள்?",
+                "question_english": "How do you say 'நான் ஒரு மாணவன்' in English?",
+                "options": [
+                    "I am a student",
+                    "I am student",
+                    "I student"
+                ],
+                "correct": 0,
+                "explanation_tamil": "'a' மறக்காமல் சேர்க்கவும் - 'I am a student'"
+            },
+            {
+                "type": "speaking",
+                "instruction_tamil": "உங்களை அறிமுகப்படுத்திக்கொள்ளுங்கள்",
+                "phrase": "Hello! My name is [Your Name]. I am from [Your City].",
+                "pronunciation_guide": "heh-loh! mai naym iz [yoor naym]. ai am from [yoor si-tee]."
+            }
+        ],
+        "tips": [
+            {
+                "type": "grammar",
+                "tamil": "'I am a student' என்று சொல்லுங்கள், 'I am student' அல்ல. 'a' மிக முக்கியம்!",
+                "english": "Always use 'a' before singular nouns: 'I am a student', not 'I am student'"
+            },
+            {
+                "type": "cultural",
+                "tamil": "ஆங்கிலத்தில் 'good name' என்று கேட்க வேண்டாம். 'What is your name?' என்று கேளுங்கள்",
+                "english": "Don't say 'What is your good name?' - just say 'What is your name?'"
+            }
+        ],
+        "next_lesson": "numbers_001"
+    },
+    {
+        "id": "numbers_001",
+        "level": "beginner",
+        "category": "numbers",
+        "order": 5,
+        "title_tamil": "எண்கள் 1-10",
+        "title_english": "Numbers 1-10",
+        "icon": "🔢",
+        "estimated_time": 10,
+        "introduction_tamil": "எண்கள் தினசரி வாழ்க்கையில் மிக முக்கியம். முதலில் 1 முதல் 10 வரை கற்றுக்கொள்வோம்.",
+        "vocabulary": [
+            {
+                "id": "word_021",
+                "tamil": "ஒன்று",
+                "english": "One",
+                "pronunciation": "wun",
+                "example_tamil": "1",
+                "example_english": "I have one book."
+            },
+            {
+                "id": "word_022",
+                "tamil": "இரண்டு",
+                "english": "Two",
+                "pronunciation": "too",
+                "example_tamil": "2",
+                "example_english": "I have two hands."
+            },
+            {
+                "id": "word_023",
+                "tamil": "மூன்று",
+                "english": "Three",
+                "pronunciation": "three",
+                "example_tamil": "3",
+                "example_english": "There are three chairs."
+            },
+            {
+                "id": "word_024",
+                "tamil": "நான்கு",
+                "english": "Four",
+                "pronunciation": "for",
+                "example_tamil": "4",
+                "example_english": "I have four friends."
+            },
+            {
+                "id": "word_025",
+                "tamil": "ஐந்து",
+                "english": "Five",
+                "pronunciation": "faiv",
+                "example_tamil": "5",
+                "example_english": "There are five fingers."
+            },
+            {
+                "id": "word_026",
+                "tamil": "ஆறு",
+                "english": "Six",
+                "pronunciation": "siks",
+                "example_tamil": "6",
+                "example_english": "I wake up at six."
+            },
+            {
+                "id": "word_027",
+                "tamil": "ஏழு",
+                "english": "Seven",
+                "pronunciation": "SEV-en",
+                "example_tamil": "7",
+                "example_english": "There are seven days in a week."
+            },
+            {
+                "id": "word_028",
+                "tamil": "எட்டு",
+                "english": "Eight",
+                "pronunciation": "ayt",
+                "example_tamil": "8",
+                "example_english": "School starts at eight."
+            },
+            {
+                "id": "word_029",
+                "tamil": "ஒன்பது",
+                "english": "Nine",
+                "pronunciation": "nain",
+                "example_tamil": "9",
+                "example_english": "I go to bed at nine."
+            },
+            {
+                "id": "word_030",
+                "tamil": "பத்து",
+                "english": "Ten",
+                "pronunciation": "ten",
+                "example_tamil": "10",
+                "example_english": "I have ten rupees."
+            }
+        ],
+        "dialogue": {
+            "scenario_tamil": "கடையில் பொருட்கள் வாங்குதல்",
+            "scenario_english": "Shopping at a store",
+            "exchanges": [
+                {
+                    "speaker": "Shopkeeper",
+                    "english": "How many apples do you want?",
+                    "tamil": "எத்தனை ஆப்பிள் வேண்டும்?"
+                },
+                {
+                    "speaker": "You",
+                    "english": "I want five apples, please.",
+                    "tamil": "ஐந்து ஆப்பிள் வேண்டும், தயவுசெய்து."
+                },
+                {
+                    "speaker": "Shopkeeper",
+                    "english": "That is ten rupees.",
+                    "tamil": "அது பத்து ரூபாய்."
+                }
+            ]
+        },
+        "practice": [
+            {
+                "type": "multiple_choice",
+                "question_tamil": "'ஏழு' என்பதை ஆங்கிலத்தில் என்ன சொல்வீர்கள்?",
+                "question_english": "How do you say 'ஏழு' in English?",
+                "options": [
+                    "Six",
+                    "Seven",
+                    "Eight"
+                ],
+                "correct": 1,
+                "explanation_tamil": "ஏழு = Seven"
+            },
+            {
+                "type": "fill_blank",
+                "question_tamil": "வெற்றிடத்தை நிரப்புங்கள்: 1, 2, ___, 4, 5",
+                "sentence": "One, Two, ___, Four, Five",
+                "answer": "Three",
+                "hint_tamil": "மூன்று = Three"
+            },
+            {
+                "type": "speaking",
+                "instruction_tamil": "1 முதல் 10 வரை சொல்லுங்கள்",
+                "phrase": "One, Two, Three, Four, Five, Six, Seven, Eight, Nine, Ten",
+                "pronunciation_guide": "wun, too, three, for, faiv, siks, sev-en, ayt, nain, ten"
+            }
+        ],
+        "tips": [
+            {
+                "type": "pronunciation",
+                "tamil": "'Three' என்பதில் 'th' ஒலி முக்கியம். நாக்கை பற்களுக்கு இடையில் வைத்து ஊதவும்",
+                "english": "For 'Three', put your tongue between your teeth and blow air for the 'th' sound"
+            }
+        ],
+        "next_lesson": "numbers_002"
+    }
+]

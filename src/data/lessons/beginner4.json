@@ -1,0 +1,351 @@
+[
+    {
+        "id": "questions_001",
+        "level": "beginner",
+        "category": "questions",
+        "order": 16,
+        "title_tamil": "என்ன, எங்கே, யார்",
+        "title_english": "What, Where, Who",
+        "icon": "❓",
+        "estimated_time": 12,
+        "introduction_tamil": "கேள்விகள் கேட்க என்ன, எங்கே, யார் என்ற சொற்களை கற்போம்.",
+        "vocabulary": [
+            {
+                "id": "word_079",
+                "tamil": "என்ன",
+                "english": "What",
+                "pronunciation": "wot",
+                "example_tamil": "பொருள் கேட்க",
+                "example_english": "What is your name?"
+            },
+            {
+                "id": "word_080",
+                "tamil": "எங்கே",
+                "english": "Where",
+                "pronunciation": "wair",
+                "example_tamil": "இடம் கேட்க",
+                "example_english": "Where are you from?"
+            },
+            {
+                "id": "word_081",
+                "tamil": "யார்",
+                "english": "Who",
+                "pronunciation": "hoo",
+                "example_tamil": "நபர் கேட்க",
+                "example_english": "Who is your teacher?"
+            },
+            {
+                "id": "word_082",
+                "tamil": "எது",
+                "english": "Which",
+                "pronunciation": "wich",
+                "example_tamil": "தேர்வு கேட்க",
+                "example_english": "Which book do you want?"
+            }
+        ],
+        "practice": [
+            {
+                "type": "multiple_choice",
+                "question_tamil": "இடம் கேட்க என்ன word?",
+                "question_english": "Which word to ask about place?",
+                "options": [
+                    "What",
+                    "Where",
+                    "Who"
+                ],
+                "correct": 1,
+                "explanation_tamil": "இடம் = Where"
+            }
+        ],
+        "next_lesson": "questions_002"
+    },
+    {
+        "id": "questions_002",
+        "level": "beginner",
+        "category": "questions",
+        "order": 17,
+        "title_tamil": "எப்போது, ஏன், எப்படி",
+        "title_english": "When, Why, How",
+        "icon": "🤔",
+        "estimated_time": 12,
+        "introduction_tamil": "மேலும் கேள்வி சொற்களை கற்போம் - எப்போது, ஏன், எப்படி.",
+        "vocabulary": [
+            {
+                "id": "word_083",
+                "tamil": "எப்போது",
+                "english": "When",
+                "pronunciation": "wen",
+                "example_tamil": "நேரம் கேட்க",
+                "example_english": "When is your birthday?"
+            },
+            {
+                "id": "word_084",
+                "tamil": "ஏன்",
+                "english": "Why",
+                "pronunciation": "wai",
+                "example_tamil": "காரணம் கேட்க",
+                "example_english": "Why are you late?"
+            },
+            {
+                "id": "word_085",
+                "tamil": "எப்படி",
+                "english": "How",
+                "pronunciation": "hau",
+                "example_tamil": "முறை கேட்க",
+                "example_english": "How are you?"
+            },
+            {
+                "id": "word_086",
+                "tamil": "எத்தனை",
+                "english": "How many",
+                "pronunciation": "hau men-ee",
+                "example_tamil": "எண்ணிக்கை",
+                "example_english": "How many books do you have?"
+            }
+        ],
+        "practice": [
+            {
+                "type": "fill_blank",
+                "question_tamil": "காரணம் கேட்க",
+                "sentence": "___ are you sad?",
+                "answer": "Why",
+                "hint_tamil": "ஏன் = Why"
+            }
+        ],
+        "next_lesson": "verbs_001"
+    },
+    {
+        "id": "verbs_001",
+        "level": "beginner",
+        "category": "grammar",
+        "order": 18,
+        "title_tamil": "அடிப்படை வினைச்சொற்கள்",
+        "title_english": "Basic Verbs",
+        "icon": "🏃",
+        "estimated_time": 15,
+        "introduction_tamil": "தினமும் பயன்படுத்தும் வினைச்சொற்களை கற்போம்.",
+        "vocabulary": [
+            {
+                "id": "word_087",
+                "tamil": "செல்கிறேன்",
+                "english": "Go",
+                "pronunciation": "goh",
+                "example_tamil": "இடம் மாறுதல்",
+                "example_english": "I go to school."
+            },
+            {
+                "id": "word_088",
+                "tamil": "வருகிறேன்",
+                "english": "Come",
+                "pronunciation": "kum",
+                "example_tamil": "இடம் நோக்கி",
+                "example_english": "Please come here."
+            },
+            {
+                "id": "word_089",
+                "tamil": "பார்க்கிறேன்",
+                "english": "See",
+                "pronunciation": "see",
+                "example_tamil": "கண்களால்",
+                "example_english": "I see a bird."
+            },
+            {
+                "id": "word_090",
+                "tamil": "கேட்கிறேன்",
+                "english": "Hear",
+                "pronunciation": "heer",
+                "example_tamil": "காதுகளால்",
+                "example_english": "I hear music."
+            },
+            {
+                "id": "word_091",
+                "tamil": "படிக்கிறேன்",
+                "english": "Read",
+                "pronunciation": "reed",
+                "example_tamil": "புத்தகம்",
+                "example_english": "I read books."
+            },
+            {
+                "id": "word_092",
+                "tamil": "எழுதுகிறேன்",
+                "english": "Write",
+                "pronunciation": "rait",
+                "example_tamil": "பேனாவால்",
+                "example_english": "I write in my notebook."
+            }
+        ],
+        "practice": [
+            {
+                "type": "multiple_choice",
+                "question_tamil": "'படிக்கிறேன்' ஆங்கிலத்தில்?",
+                "question_english": "What is 'படிக்கிறேன்' in English?",
+                "options": [
+                    "Write",
+                    "Read",
+                    "See"
+                ],
+                "correct": 1,
+                "explanation_tamil": "படிக்கிறேன் = Read"
+            }
+        ],
+        "next_lesson": "polite_001"
+    },
+    {
+        "id": "polite_001",
+        "level": "beginner",
+        "category": "greetings",
+        "order": 19,
+        "title_tamil": "மரியாதையான சொற்கள்",
+        "title_english": "Polite Words",
+        "icon": "🙏",
+        "estimated_time": 10,
+        "introduction_tamil": "Please, Sorry, Excuse me போன்ற மரியாதையான சொற்களை கற்போம்.",
+        "vocabulary": [
+            {
+                "id": "word_093",
+                "tamil": "தயவுசெய்து",
+                "english": "Please",
+                "pronunciation": "pleez",
+                "example_tamil": "கேட்கும்போது",
+                "example_english": "Please help me."
+            },
+            {
+                "id": "word_094",
+                "tamil": "மன்னிக்கவும்",
+                "english": "Sorry",
+                "pronunciation": "SOR-ee",
+                "example_tamil": "தவறுக்கு",
+                "example_english": "Sorry, I am late."
+            },
+            {
+                "id": "word_095",
+                "tamil": "மன்னிக்கவும் (கவனம் ஈர்க்க)",
+                "english": "Excuse me",
+                "pronunciation": "eks-KYOOZ mee",
+                "example_tamil": "கவனம் பெற",
+                "example_english": "Excuse me, where is the bus stop?"
+            },
+            {
+                "id": "word_096",
+                "tamil": "நன்றி",
+                "english": "Thank you",
+                "pronunciation": "THANK yoo",
+                "example_tamil": "நன்றி சொல்ல",
+                "example_english": "Thank you for your help."
+            },
+            {
+                "id": "word_097",
+                "tamil": "வரவேற்கிறேன்",
+                "english": "You're welcome",
+                "pronunciation": "yoor WEL-kum",
+                "example_tamil": "நன்றிக்கு பதில்",
+                "example_english": "You're welcome!"
+            }
+        ],
+        "practice": [
+            {
+                "type": "speaking",
+                "instruction_tamil": "மரியாதையாக கேளுங்கள்",
+                "phrase": "Excuse me, can you please help me? Thank you!",
+                "pronunciation_guide": "eks-kyooz mee, kan yoo pleez help mee? thank yoo!"
+            }
+        ],
+        "next_lesson": "time_001"
+    },
+    {
+        "id": "time_001",
+        "level": "beginner",
+        "category": "numbers",
+        "order": 20,
+        "title_tamil": "நேரம் சொல்வது",
+        "title_english": "Telling Time",
+        "icon": "🕐",
+        "estimated_time": 12,
+        "introduction_tamil": "நேரத்தை ஆங்கிலத்தில் சொல்ல கற்போம்.",
+        "vocabulary": [
+            {
+                "id": "word_098",
+                "tamil": "என்ன நேரம்?",
+                "english": "What time is it?",
+                "pronunciation": "wot taim iz it",
+                "example_tamil": "நேரம் கேட்க",
+                "example_english": "What time is it now?"
+            },
+            {
+                "id": "word_099",
+                "tamil": "மணி",
+                "english": "o'clock",
+                "pronunciation": "oh-klok",
+                "example_tamil": "சரியான மணி",
+                "example_english": "It is 5 o'clock."
+            },
+            {
+                "id": "word_100",
+                "tamil": "அரை மணி",
+                "english": "half past",
+                "pronunciation": "haf past",
+                "example_tamil": "30 நிமிடம்",
+                "example_english": "It is half past six."
+            },
+            {
+                "id": "word_101",
+                "tamil": "காலை",
+                "english": "AM (morning)",
+                "pronunciation": "ay-em",
+                "example_tamil": "காலை நேரம்",
+                "example_english": "I wake up at 6 AM."
+            },
+            {
+                "id": "word_102",
+                "tamil": "மாலை/இரவு",
+                "english": "PM (afternoon/evening)",
+                "pronunciation": "pee-em",
+                "example_tamil": "மாலை நேரம்",
+                "example_english": "I sleep at 10 PM."
+            }
+        ],
+        "dialogue": {
+            "scenario_tamil": "நேரம் கேட்டல்",
+            "scenario_english": "Asking for time",
+            "exchanges": [
+                {
+                    "speaker": "You",
+                    "english": "Excuse me, what time is it?",
+                    "tamil": "மன்னிக்கவும், என்ன நேரம்?"
+                },
+                {
+                    "speaker": "Person",
+                    "english": "It is 3 o'clock.",
+                    "tamil": "3 மணி."
+                },
+                {
+                    "speaker": "You",
+                    "english": "Thank you!",
+                    "tamil": "நன்றி!"
+                }
+            ]
+        },
+        "practice": [
+            {
+                "type": "multiple_choice",
+                "question_tamil": "'5 மணி' ஆங்கிலத்தில்?",
+                "question_english": "How to say '5 மணி' in English?",
+                "options": [
+                    "5 time",
+                    "5 o'clock",
+                    "5 hour"
+                ],
+                "correct": 1,
+                "explanation_tamil": "5 மணி = 5 o'clock"
+            }
+        ],
+        "tips": [
+            {
+                "type": "cultural",
+                "tamil": "AM = காலை 12 முதல் மதியம் 12 வரை, PM = மதியம் 12 முதல் இரவு 12 வரை",
+                "english": "AM is from midnight to noon, PM is from noon to midnight"
+            }
+        ],
+        "next_lesson": null
+    }
+]

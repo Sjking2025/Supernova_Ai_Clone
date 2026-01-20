@@ -1,0 +1,330 @@
+[
+    {
+        "id": "numbers_002",
+        "level": "beginner",
+        "category": "numbers",
+        "order": 6,
+        "title_tamil": "எண்கள் 11-20",
+        "title_english": "Numbers 11-20",
+        "icon": "🔢",
+        "estimated_time": 10,
+        "introduction_tamil": "இப்போது 11 முதல் 20 வரை எண்களை கற்றுக்கொள்வோம்.",
+        "vocabulary": [
+            {
+                "id": "word_031",
+                "tamil": "பதினொன்று",
+                "english": "Eleven",
+                "pronunciation": "ee-LEV-en",
+                "example_tamil": "11",
+                "example_english": "I am eleven years old."
+            },
+            {
+                "id": "word_032",
+                "tamil": "பன்னிரண்டு",
+                "english": "Twelve",
+                "pronunciation": "twelv",
+                "example_tamil": "12",
+                "example_english": "There are twelve months."
+            },
+            {
+                "id": "word_033",
+                "tamil": "பதிமூன்று",
+                "english": "Thirteen",
+                "pronunciation": "thur-TEEN",
+                "example_tamil": "13",
+                "example_english": "I have thirteen books."
+            },
+            {
+                "id": "word_034",
+                "tamil": "பதினான்கு",
+                "english": "Fourteen",
+                "pronunciation": "for-TEEN",
+                "example_tamil": "14",
+                "example_english": "She is fourteen."
+            },
+            {
+                "id": "word_035",
+                "tamil": "பதினைந்து",
+                "english": "Fifteen",
+                "pronunciation": "fif-TEEN",
+                "example_tamil": "15",
+                "example_english": "I am fifteen years old."
+            }
+        ],
+        "practice": [
+            {
+                "type": "multiple_choice",
+                "question_tamil": "'பன்னிரண்டு' ஆங்கிலத்தில்?",
+                "question_english": "What is 'பன்னிரண்டு' in English?",
+                "options": [
+                    "Eleven",
+                    "Twelve",
+                    "Thirteen"
+                ],
+                "correct": 1,
+                "explanation_tamil": "பன்னிரண்டு = Twelve"
+            }
+        ],
+        "next_lesson": "daily_001"
+    },
+    {
+        "id": "daily_001",
+        "level": "beginner",
+        "category": "daily",
+        "order": 7,
+        "title_tamil": "தினசரி செயல்கள்",
+        "title_english": "Daily Activities",
+        "icon": "☀️",
+        "estimated_time": 12,
+        "introduction_tamil": "தினசரி செயல்களை ஆங்கிலத்தில் சொல்ல கற்றுக்கொள்வோம்.",
+        "vocabulary": [
+            {
+                "id": "word_036",
+                "tamil": "எழுந்திருக்கிறேன்",
+                "english": "I wake up",
+                "pronunciation": "ai wayk up",
+                "example_tamil": "காலையில்",
+                "example_english": "I wake up at 6 AM."
+            },
+            {
+                "id": "word_037",
+                "tamil": "குளிக்கிறேன்",
+                "english": "I take a bath",
+                "pronunciation": "ai tayk a bath",
+                "example_tamil": "தினமும்",
+                "example_english": "I take a bath every day."
+            },
+            {
+                "id": "word_038",
+                "tamil": "சாப்பிடுகிறேன்",
+                "english": "I eat",
+                "pronunciation": "ai eet",
+                "example_tamil": "உணவு",
+                "example_english": "I eat breakfast."
+            },
+            {
+                "id": "word_039",
+                "tamil": "பள்ளிக்கு செல்கிறேன்",
+                "english": "I go to school",
+                "pronunciation": "ai goh too skool",
+                "example_tamil": "காலையில்",
+                "example_english": "I go to school at 8 AM."
+            },
+            {
+                "id": "word_040",
+                "tamil": "தூங்குகிறேன்",
+                "english": "I sleep",
+                "pronunciation": "ai sleep",
+                "example_tamil": "இரவில்",
+                "example_english": "I sleep at 10 PM."
+            }
+        ],
+        "practice": [
+            {
+                "type": "multiple_choice",
+                "question_tamil": "'நான் சாப்பிடுகிறேன்' ஆங்கிலத்தில்?",
+                "question_english": "How to say 'நான் சாப்பிடுகிறேன்'?",
+                "options": [
+                    "I eat",
+                    "I sleep",
+                    "I go"
+                ],
+                "correct": 0,
+                "explanation_tamil": "சாப்பிடுகிறேன் = I eat"
+            }
+        ],
+        "next_lesson": "daily_002"
+    },
+    {
+        "id": "daily_002",
+        "level": "beginner",
+        "category": "daily",
+        "order": 8,
+        "title_tamil": "காலை நடவடிக்கைகள்",
+        "title_english": "Morning Routine",
+        "icon": "🌅",
+        "estimated_time": 10,
+        "introduction_tamil": "காலையில் செய்யும் வேலைகளை ஆங்கிலத்தில் சொல்வோம்.",
+        "vocabulary": [
+            {
+                "id": "word_041",
+                "tamil": "பல் துலக்குகிறேன்",
+                "english": "I brush my teeth",
+                "pronunciation": "ai brush mai teeth",
+                "example_tamil": "காலையில்",
+                "example_english": "I brush my teeth every morning."
+            },
+            {
+                "id": "word_042",
+                "tamil": "முகம் கழுவுகிறேன்",
+                "english": "I wash my face",
+                "pronunciation": "ai wosh mai fays",
+                "example_tamil": "எழுந்தவுடன்",
+                "example_english": "I wash my face after waking up."
+            },
+            {
+                "id": "word_043",
+                "tamil": "உடை அணிகிறேன்",
+                "english": "I get dressed",
+                "pronunciation": "ai get drest",
+                "example_tamil": "பள்ளிக்கு",
+                "example_english": "I get dressed for school."
+            },
+            {
+                "id": "word_044",
+                "tamil": "காலை உணவு",
+                "english": "breakfast",
+                "pronunciation": "BREK-fust",
+                "example_tamil": "காலை உணவு",
+                "example_english": "I eat breakfast at 7 AM."
+            }
+        ],
+        "practice": [
+            {
+                "type": "speaking",
+                "instruction_tamil": "சொல்லுங்கள்",
+                "phrase": "I wake up, brush my teeth, and eat breakfast.",
+                "pronunciation_guide": "ai wayk up, brush mai teeth, and eet brek-fust"
+            }
+        ],
+        "next_lesson": "family_001"
+    },
+    {
+        "id": "family_001",
+        "level": "beginner",
+        "category": "family",
+        "order": 9,
+        "title_tamil": "குடும்ப உறுப்பினர்கள்",
+        "title_english": "Family Members",
+        "icon": "👨‍👩‍👧‍👦",
+        "estimated_time": 12,
+        "introduction_tamil": "குடும்ப உறுப்பினர்களை ஆங்கிலத்தில் அறிமுகப்படுத்துவோம்.",
+        "vocabulary": [
+            {
+                "id": "word_045",
+                "tamil": "அப்பா",
+                "english": "Father",
+                "pronunciation": "FAA-ther",
+                "example_tamil": "என் அப்பா",
+                "example_english": "My father is a teacher."
+            },
+            {
+                "id": "word_046",
+                "tamil": "அம்மா",
+                "english": "Mother",
+                "pronunciation": "MUH-ther",
+                "example_tamil": "என் அம்மா",
+                "example_english": "My mother is kind."
+            },
+            {
+                "id": "word_047",
+                "tamil": "அண்ணன்/தம்பி",
+                "english": "Brother",
+                "pronunciation": "BRUH-ther",
+                "example_tamil": "சகோதரன்",
+                "example_english": "I have one brother."
+            },
+            {
+                "id": "word_048",
+                "tamil": "அக்கா/தங்கை",
+                "english": "Sister",
+                "pronunciation": "SIS-ter",
+                "example_tamil": "சகோதரி",
+                "example_english": "My sister is younger than me."
+            },
+            {
+                "id": "word_049",
+                "tamil": "தாத்தா",
+                "english": "Grandfather",
+                "pronunciation": "GRAND-faa-ther",
+                "example_tamil": "பாட்டன்",
+                "example_english": "My grandfather is 70 years old."
+            },
+            {
+                "id": "word_050",
+                "tamil": "பாட்டி",
+                "english": "Grandmother",
+                "pronunciation": "GRAND-muh-ther",
+                "example_tamil": "பாட்டி",
+                "example_english": "My grandmother cooks well."
+            }
+        ],
+        "practice": [
+            {
+                "type": "multiple_choice",
+                "question_tamil": "'அம்மா' ஆங்கிலத்தில்?",
+                "question_english": "What is 'அம்மா' in English?",
+                "options": [
+                    "Father",
+                    "Mother",
+                    "Sister"
+                ],
+                "correct": 1,
+                "explanation_tamil": "அம்மா = Mother"
+            }
+        ],
+        "next_lesson": "family_002"
+    },
+    {
+        "id": "family_002",
+        "level": "beginner",
+        "category": "family",
+        "order": 10,
+        "title_tamil": "என் குடும்பம்",
+        "title_english": "My Family",
+        "icon": "🏠",
+        "estimated_time": 10,
+        "introduction_tamil": "உங்கள் குடும்பத்தைப் பற்றி சொல்ல கற்றுக்கொள்வோம்.",
+        "vocabulary": [
+            {
+                "id": "word_051",
+                "tamil": "குடும்பம்",
+                "english": "Family",
+                "pronunciation": "FAM-uh-lee",
+                "example_tamil": "என் குடும்பம்",
+                "example_english": "I love my family."
+            },
+            {
+                "id": "word_052",
+                "tamil": "பெற்றோர்",
+                "english": "Parents",
+                "pronunciation": "PAIR-ents",
+                "example_tamil": "அப்பா அம்மா",
+                "example_english": "My parents love me."
+            },
+            {
+                "id": "word_053",
+                "tamil": "உறவினர்கள்",
+                "english": "Relatives",
+                "pronunciation": "REL-uh-tivs",
+                "example_tamil": "சொந்தங்கள்",
+                "example_english": "I have many relatives."
+            }
+        ],
+        "dialogue": {
+            "scenario_tamil": "குடும்பத்தை அறிமுகப்படுத்துதல்",
+            "scenario_english": "Introducing your family",
+            "exchanges": [
+                {
+                    "speaker": "Friend",
+                    "english": "Tell me about your family.",
+                    "tamil": "உன் குடும்பத்தை பற்றி சொல்."
+                },
+                {
+                    "speaker": "You",
+                    "english": "I have four members in my family - my father, mother, sister, and me.",
+                    "tamil": "என் குடும்பத்தில் நான்கு பேர் - அப்பா, அம்மா, தங்கை, நான்."
+                }
+            ]
+        },
+        "practice": [
+            {
+                "type": "speaking",
+                "instruction_tamil": "உங்கள் குடும்பத்தை அறிமுகப்படுத்துங்கள்",
+                "phrase": "I have a small family. My father, mother, and I.",
+                "pronunciation_guide": "ai hav a smol fam-uh-lee"
+            }
+        ],
+        "next_lesson": "colors_001"
+    }
+]

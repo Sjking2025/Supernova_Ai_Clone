@@ -1,0 +1,338 @@
+[
+    {
+        "id": "colors_001",
+        "level": "beginner",
+        "category": "colors",
+        "order": 11,
+        "title_tamil": "நிறங்கள்",
+        "title_english": "Colors",
+        "icon": "🎨",
+        "estimated_time": 10,
+        "introduction_tamil": "நிறங்களை ஆங்கிலத்தில் கற்றுக்கொள்வோம்.",
+        "vocabulary": [
+            {
+                "id": "word_054",
+                "tamil": "சிவப்பு",
+                "english": "Red",
+                "pronunciation": "red",
+                "example_tamil": "ஆப்பிள் நிறம்",
+                "example_english": "The apple is red."
+            },
+            {
+                "id": "word_055",
+                "tamil": "நீலம்",
+                "english": "Blue",
+                "pronunciation": "bloo",
+                "example_tamil": "வானம் நிறம்",
+                "example_english": "The sky is blue."
+            },
+            {
+                "id": "word_056",
+                "tamil": "பச்சை",
+                "english": "Green",
+                "pronunciation": "green",
+                "example_tamil": "இலை நிறம்",
+                "example_english": "The leaves are green."
+            },
+            {
+                "id": "word_057",
+                "tamil": "மஞ்சள்",
+                "english": "Yellow",
+                "pronunciation": "YEL-oh",
+                "example_tamil": "வாழைப்பழம்",
+                "example_english": "Bananas are yellow."
+            },
+            {
+                "id": "word_058",
+                "tamil": "வெள்ளை",
+                "english": "White",
+                "pronunciation": "wait",
+                "example_tamil": "பால் நிறம்",
+                "example_english": "Milk is white."
+            },
+            {
+                "id": "word_059",
+                "tamil": "கருப்பு",
+                "english": "Black",
+                "pronunciation": "blak",
+                "example_tamil": "இரவு",
+                "example_english": "The night is black."
+            }
+        ],
+        "practice": [
+            {
+                "type": "multiple_choice",
+                "question_tamil": "வானம் என்ன நிறம்?",
+                "question_english": "What color is the sky?",
+                "options": [
+                    "Red",
+                    "Blue",
+                    "Green"
+                ],
+                "correct": 1,
+                "explanation_tamil": "வானம் நீலம் = The sky is blue"
+            }
+        ],
+        "next_lesson": "objects_001"
+    },
+    {
+        "id": "objects_001",
+        "level": "beginner",
+        "category": "objects",
+        "order": 12,
+        "title_tamil": "வீட்டு பொருட்கள்",
+        "title_english": "Household Items",
+        "icon": "🏠",
+        "estimated_time": 12,
+        "introduction_tamil": "வீட்டில் உள்ள பொருட்களை ஆங்கிலத்தில் கற்போம்.",
+        "vocabulary": [
+            {
+                "id": "word_060",
+                "tamil": "நாற்காலி",
+                "english": "Chair",
+                "pronunciation": "chair",
+                "example_tamil": "உட்கார",
+                "example_english": "Please sit on the chair."
+            },
+            {
+                "id": "word_061",
+                "tamil": "மேசை",
+                "english": "Table",
+                "pronunciation": "TAY-bul",
+                "example_tamil": "எழுத",
+                "example_english": "The book is on the table."
+            },
+            {
+                "id": "word_062",
+                "tamil": "படுக்கை",
+                "english": "Bed",
+                "pronunciation": "bed",
+                "example_tamil": "தூங்க",
+                "example_english": "I sleep on the bed."
+            },
+            {
+                "id": "word_063",
+                "tamil": "கதவு",
+                "english": "Door",
+                "pronunciation": "dor",
+                "example_tamil": "வாசல்",
+                "example_english": "Open the door."
+            },
+            {
+                "id": "word_064",
+                "tamil": "ஜன்னல்",
+                "english": "Window",
+                "pronunciation": "WIN-doh",
+                "example_tamil": "காற்று வர",
+                "example_english": "Open the window."
+            }
+        ],
+        "practice": [
+            {
+                "type": "multiple_choice",
+                "question_tamil": "'மேசை' ஆங்கிலத்தில்?",
+                "question_english": "What is 'மேசை' in English?",
+                "options": [
+                    "Chair",
+                    "Table",
+                    "Bed"
+                ],
+                "correct": 1,
+                "explanation_tamil": "மேசை = Table"
+            }
+        ],
+        "next_lesson": "objects_002"
+    },
+    {
+        "id": "objects_002",
+        "level": "beginner",
+        "category": "objects",
+        "order": 13,
+        "title_tamil": "பள்ளி பொருட்கள்",
+        "title_english": "School Items",
+        "icon": "📚",
+        "estimated_time": 10,
+        "introduction_tamil": "பள்ளியில் பயன்படுத்தும் பொருட்களை கற்போம்.",
+        "vocabulary": [
+            {
+                "id": "word_065",
+                "tamil": "புத்தகம்",
+                "english": "Book",
+                "pronunciation": "buk",
+                "example_tamil": "படிக்க",
+                "example_english": "I read a book."
+            },
+            {
+                "id": "word_066",
+                "tamil": "பேனா",
+                "english": "Pen",
+                "pronunciation": "pen",
+                "example_tamil": "எழுத",
+                "example_english": "Give me a pen."
+            },
+            {
+                "id": "word_067",
+                "tamil": "பென்சில்",
+                "english": "Pencil",
+                "pronunciation": "PEN-sil",
+                "example_tamil": "வரைய",
+                "example_english": "I draw with a pencil."
+            },
+            {
+                "id": "word_068",
+                "tamil": "நோட்டு புத்தகம்",
+                "english": "Notebook",
+                "pronunciation": "NOHT-buk",
+                "example_tamil": "எழுத",
+                "example_english": "I write in my notebook."
+            },
+            {
+                "id": "word_069",
+                "tamil": "பை",
+                "english": "Bag",
+                "pronunciation": "bag",
+                "example_tamil": "பள்ளி பை",
+                "example_english": "My school bag is heavy."
+            }
+        ],
+        "practice": [
+            {
+                "type": "speaking",
+                "instruction_tamil": "சொல்லுங்கள்",
+                "phrase": "I have a book, a pen, and a notebook in my bag.",
+                "pronunciation_guide": "ai hav a buk, a pen, and a noht-buk in mai bag"
+            }
+        ],
+        "next_lesson": "grammar_001"
+    },
+    {
+        "id": "grammar_001",
+        "level": "beginner",
+        "category": "grammar",
+        "order": 14,
+        "title_tamil": "Am, Is, Are",
+        "title_english": "Be Verbs - Am, Is, Are",
+        "icon": "📖",
+        "estimated_time": 15,
+        "introduction_tamil": "Am, Is, Are - இவை மிக முக்கியமான verbs. சரியாக பயன்படுத்த கற்போம்.",
+        "vocabulary": [
+            {
+                "id": "word_070",
+                "tamil": "நான் இருக்கிறேன்",
+                "english": "I am",
+                "pronunciation": "ai am",
+                "example_tamil": "I + am",
+                "example_english": "I am happy."
+            },
+            {
+                "id": "word_071",
+                "tamil": "நீ இருக்கிறாய்",
+                "english": "You are",
+                "pronunciation": "yoo aar",
+                "example_tamil": "You + are",
+                "example_english": "You are my friend."
+            },
+            {
+                "id": "word_072",
+                "tamil": "அவன்/அவள் இருக்கிறான்",
+                "english": "He/She is",
+                "pronunciation": "hee/shee iz",
+                "example_tamil": "He/She + is",
+                "example_english": "She is a doctor."
+            },
+            {
+                "id": "word_073",
+                "tamil": "அவர்கள் இருக்கிறார்கள்",
+                "english": "They are",
+                "pronunciation": "they aar",
+                "example_tamil": "They + are",
+                "example_english": "They are students."
+            },
+            {
+                "id": "word_074",
+                "tamil": "நாங்கள் இருக்கிறோம்",
+                "english": "We are",
+                "pronunciation": "wee aar",
+                "example_tamil": "We + are",
+                "example_english": "We are friends."
+            }
+        ],
+        "tips": [
+            {
+                "type": "grammar",
+                "tamil": "I = am, You/We/They = are, He/She/It = is என்று நினைவில் கொள்ளுங்கள்",
+                "english": "Remember: I = am, You/We/They = are, He/She/It = is"
+            }
+        ],
+        "practice": [
+            {
+                "type": "multiple_choice",
+                "question_tamil": "'She ___ a teacher' - சரியான பதில்?",
+                "question_english": "Fill: 'She ___ a teacher'",
+                "options": [
+                    "am",
+                    "is",
+                    "are"
+                ],
+                "correct": 1,
+                "explanation_tamil": "She + is = She is a teacher"
+            }
+        ],
+        "next_lesson": "grammar_002"
+    },
+    {
+        "id": "grammar_002",
+        "level": "beginner",
+        "category": "grammar",
+        "order": 15,
+        "title_tamil": "எளிய வாக்கியங்கள்",
+        "title_english": "Simple Sentences",
+        "icon": "✏️",
+        "estimated_time": 12,
+        "introduction_tamil": "எளிய ஆங்கில வாக்கியங்களை உருவாக்க கற்போம்.",
+        "vocabulary": [
+            {
+                "id": "word_075",
+                "tamil": "இது",
+                "english": "This is",
+                "pronunciation": "this iz",
+                "example_tamil": "அருகில்",
+                "example_english": "This is my book."
+            },
+            {
+                "id": "word_076",
+                "tamil": "அது",
+                "english": "That is",
+                "pronunciation": "that iz",
+                "example_tamil": "தொலைவில்",
+                "example_english": "That is your house."
+            },
+            {
+                "id": "word_077",
+                "tamil": "இவை",
+                "english": "These are",
+                "pronunciation": "theez aar",
+                "example_tamil": "பல (அருகில்)",
+                "example_english": "These are my friends."
+            },
+            {
+                "id": "word_078",
+                "tamil": "அவை",
+                "english": "Those are",
+                "pronunciation": "thohz aar",
+                "example_tamil": "பல (தொலைவில்)",
+                "example_english": "Those are trees."
+            }
+        ],
+        "practice": [
+            {
+                "type": "fill_blank",
+                "question_tamil": "வெற்றிடத்தை நிரப்புங்கள்",
+                "sentence": "___ is my mother.",
+                "answer": "This",
+                "hint_tamil": "இது = This"
+            }
+        ],
+        "next_lesson": "questions_001"
+    }
+]
