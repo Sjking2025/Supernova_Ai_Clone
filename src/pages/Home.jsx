@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { useProgress } from '../hooks/useProgress'
 import { getLessonStats, getAllLessons } from '../data'
+import DailyChallenge from '../components/DailyChallenge'
 
 export default function Home() {
   const { progress, loading, levelProgress } = useProgress()
@@ -116,6 +117,11 @@ export default function Home() {
         </div>
       )}
       
+      {/* Daily Challenge */}
+      <div className="mb-6">
+        <DailyChallenge />
+      </div>
+      
       {/* Quick Actions */}
       <div className="mb-6">
         <h2 className="text-lg font-semibold mb-3">Quick Practice</h2>
@@ -127,6 +133,22 @@ export default function Home() {
             <span className="text-3xl mb-2">💬</span>
             <span className="font-medium">AI Tutor</span>
             <span className="text-xs text-slate-400 tamil">AI ஆசிரியர்</span>
+          </Link>
+          <Link 
+            to="/roleplay"
+            className="glass-light rounded-xl p-4 card-hover flex flex-col items-center text-center"
+          >
+            <span className="text-3xl mb-2">🎭</span>
+            <span className="font-medium">Role-Play</span>
+            <span className="text-xs text-slate-400 tamil">உரையாடல்</span>
+          </Link>
+          <Link 
+            to="/exercises"
+            className="glass-light rounded-xl p-4 card-hover flex flex-col items-center text-center"
+          >
+            <span className="text-3xl mb-2">🏋️</span>
+            <span className="font-medium">Exercises</span>
+            <span className="text-xs text-slate-400 tamil">பயிற்சிகள்</span>
           </Link>
           <Link 
             to="/vocabulary"

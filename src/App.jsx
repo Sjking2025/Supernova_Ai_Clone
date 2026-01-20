@@ -6,6 +6,9 @@ import Lesson from './pages/Lesson'
 import Practice from './pages/Practice'
 import Vocabulary from './pages/Vocabulary'
 import Profile from './pages/Profile'
+import RolePlay from './pages/RolePlay'
+import RolePlaySession from './pages/RolePlaySession'
+import Exercises from './pages/Exercises'
 
 function App() {
   return (
@@ -17,9 +20,13 @@ function App() {
         <Route path="practice" element={<Practice />} />
         <Route path="vocabulary" element={<Vocabulary />} />
         <Route path="profile" element={<Profile />} />
+        <Route path="roleplay" element={<RolePlay />} />
+        <Route path="roleplay/:scenarioId" element={<RolePlaySession />} />
+        <Route path="exercises" element={<Exercises />} />
       </Route>
     </Routes>
   )
 }
 
 export default App
+

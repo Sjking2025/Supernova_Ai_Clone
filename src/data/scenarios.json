@@ -1,0 +1,680 @@
+[
+    {
+        "id": "shop_001",
+        "title_english": "At a Shop",
+        "title_tamil": "கடையில்",
+        "icon": "🛒",
+        "description_tamil": "பொருட்கள் வாங்குவது, விலை கேட்பது, பேரம் பேசுவது கற்றுக்கொள்வோம்",
+        "difficulty": "beginner",
+        "estimated_time": 10,
+        "setting": "A local grocery shop",
+        "characters": [
+            "You (Customer)",
+            "Shopkeeper"
+        ],
+        "objectives": [
+            "Ask for items",
+            "Ask the price",
+            "Say quantities",
+            "Pay and thank"
+        ],
+        "dialogue": [
+            {
+                "speaker": "system",
+                "instruction_tamil": "நீங்கள் ஒரு கடைக்கு போகிறீர்கள். கடைக்காரரை வணக்கம் சொல்லுங்கள்.",
+                "options": [
+                    {
+                        "text": "Hello! Good morning!",
+                        "correct": true,
+                        "feedback": "Great greeting!"
+                    },
+                    {
+                        "text": "Give me apples.",
+                        "correct": false,
+                        "feedback": "முதலில் வணக்கம் சொல்லுங்கள்"
+                    }
+                ]
+            },
+            {
+                "speaker": "Shopkeeper",
+                "text": "Good morning! How can I help you?",
+                "tamil": "காலை வணக்கம்! நான் எப்படி உதவ முடியும்?"
+            },
+            {
+                "speaker": "system",
+                "instruction_tamil": "நீங்கள் ஆப்பிள் வாங்க விரும்புகிறீர்கள். எப்படி கேட்பீர்கள்?",
+                "options": [
+                    {
+                        "text": "I want to buy some apples, please.",
+                        "correct": true,
+                        "feedback": "Perfect! Polite and clear."
+                    },
+                    {
+                        "text": "I want apple.",
+                        "correct": false,
+                        "feedback": "'some apples' என்று சொல்லுங்கள், 'please' சேர்க்கவும்"
+                    },
+                    {
+                        "text": "Give apple.",
+                        "correct": false,
+                        "feedback": "இது மரியாதையாக இல்லை. 'I want to buy... please' பயன்படுத்தவும்"
+                    }
+                ]
+            },
+            {
+                "speaker": "Shopkeeper",
+                "text": "Sure! How many apples do you want?",
+                "tamil": "சரி! எத்தனை ஆப்பிள் வேண்டும்?"
+            },
+            {
+                "speaker": "system",
+                "instruction_tamil": "நீங்கள் 5 ஆப்பிள் வேண்டும் என்று சொல்லுங்கள்.",
+                "options": [
+                    {
+                        "text": "I want five apples.",
+                        "correct": true,
+                        "feedback": "Correct!"
+                    },
+                    {
+                        "text": "Five.",
+                        "correct": false,
+                        "feedback": "முழு வாக்கியமாக சொல்லுங்கள்: 'I want five apples'"
+                    },
+                    {
+                        "text": "I want 5 apple.",
+                        "correct": false,
+                        "feedback": "'apples' - பன்மையில் சொல்லுங்கள்"
+                    }
+                ]
+            },
+            {
+                "speaker": "Shopkeeper",
+                "text": "Here are five apples. That will be fifty rupees.",
+                "tamil": "இங்கே ஐந்து ஆப்பிள். ஐம்பது ரூபாய் ஆகும்."
+            },
+            {
+                "speaker": "system",
+                "instruction_tamil": "பணம் கொடுத்து நன்றி சொல்லுங்கள்.",
+                "options": [
+                    {
+                        "text": "Here you go. Thank you!",
+                        "correct": true,
+                        "feedback": "Perfect ending!"
+                    },
+                    {
+                        "text": "Thank you very much!",
+                        "correct": true,
+                        "feedback": "Very polite!"
+                    },
+                    {
+                        "text": "Okay.",
+                        "correct": false,
+                        "feedback": "நன்றி சொல்வது நல்ல பழக்கம்"
+                    }
+                ]
+            },
+            {
+                "speaker": "Shopkeeper",
+                "text": "Thank you! Please come again!",
+                "tamil": "நன்றி! மீண்டும் வாருங்கள்!"
+            }
+        ],
+        "vocabulary_used": [
+            "apples",
+            "buy",
+            "how many",
+            "rupees",
+            "thank you",
+            "please"
+        ],
+        "tips": [
+            {
+                "tamil": "'Please' சேர்ப்பது மரியாதை காட்டும்",
+                "english": "Adding 'please' shows politeness"
+            },
+            {
+                "tamil": "பன்மைக்கு 's' சேர்க்கவும்: apple → apples",
+                "english": "Add 's' for plural: apple → apples"
+            }
+        ]
+    },
+    {
+        "id": "hospital_001",
+        "title_english": "At a Hospital",
+        "title_tamil": "மருத்துவமனையில்",
+        "icon": "🏥",
+        "description_tamil": "உடல்நிலை பற்றி சொல்வது, அறிகுறிகளை விவரிப்பது கற்றுக்கொள்வோம்",
+        "difficulty": "beginner",
+        "estimated_time": 12,
+        "setting": "A hospital reception and doctor's room",
+        "characters": [
+            "You (Patient)",
+            "Receptionist",
+            "Doctor"
+        ],
+        "objectives": [
+            "Check in at reception",
+            "Describe symptoms",
+            "Understand doctor's advice"
+        ],
+        "dialogue": [
+            {
+                "speaker": "system",
+                "instruction_tamil": "மருத்துவமனை வரவேற்பில் உங்களை அறிமுகப்படுத்துங்கள்.",
+                "options": [
+                    {
+                        "text": "Hello, I am not feeling well. I need to see a doctor.",
+                        "correct": true,
+                        "feedback": "Clear and polite!"
+                    },
+                    {
+                        "text": "Doctor want.",
+                        "correct": false,
+                        "feedback": "'I need to see a doctor' என்று சொல்லுங்கள்"
+                    }
+                ]
+            },
+            {
+                "speaker": "Receptionist",
+                "text": "I'm sorry to hear that. What is your name, please?",
+                "tamil": "வருத்தமாக இருக்கிறது. உங்கள் பெயர் என்ன?"
+            },
+            {
+                "speaker": "system",
+                "instruction_tamil": "உங்கள் பெயரை சொல்லுங்கள்.",
+                "options": [
+                    {
+                        "text": "My name is [Your Name].",
+                        "correct": true,
+                        "feedback": "Perfect!"
+                    },
+                    {
+                        "text": "[Your Name].",
+                        "correct": false,
+                        "feedback": "முழு வாக்கியம்: 'My name is...'"
+                    }
+                ]
+            },
+            {
+                "speaker": "Receptionist",
+                "text": "Please have a seat. The doctor will see you soon.",
+                "tamil": "தயவுசெய்து உட்காருங்கள். டாக்டர் விரைவில் உங்களை பார்ப்பார்."
+            },
+            {
+                "speaker": "Doctor",
+                "text": "Hello! What seems to be the problem?",
+                "tamil": "வணக்கம்! என்ன பிரச்சனை?"
+            },
+            {
+                "speaker": "system",
+                "instruction_tamil": "உங்கள் அறிகுறிகளை சொல்லுங்கள் - தலைவலி இருக்கிறது.",
+                "options": [
+                    {
+                        "text": "I have a headache and I feel tired.",
+                        "correct": true,
+                        "feedback": "Good description of symptoms!"
+                    },
+                    {
+                        "text": "Head pain.",
+                        "correct": false,
+                        "feedback": "'I have a headache' என்று முழு வாக்கியம் பயன்படுத்தவும்"
+                    },
+                    {
+                        "text": "I am having headache.",
+                        "correct": false,
+                        "feedback": "'I have a headache' - 'having' வேண்டாம்"
+                    }
+                ]
+            },
+            {
+                "speaker": "Doctor",
+                "text": "I see. Do you have a fever?",
+                "tamil": "புரிகிறது. காய்ச்சல் இருக்கிறதா?"
+            },
+            {
+                "speaker": "system",
+                "instruction_tamil": "காய்ச்சல் இருக்கிறது என்று சொல்லுங்கள்.",
+                "options": [
+                    {
+                        "text": "Yes, I have a fever.",
+                        "correct": true,
+                        "feedback": "Correct!"
+                    },
+                    {
+                        "text": "Yes fever.",
+                        "correct": false,
+                        "feedback": "'Yes, I have a fever' - முழு வாக்கியம்"
+                    }
+                ]
+            },
+            {
+                "speaker": "Doctor",
+                "text": "Take this medicine twice a day. Get some rest and drink plenty of water.",
+                "tamil": "இந்த மருந்தை தினம் இரண்டு முறை எடுங்கள். ஓய்வு எடுங்கள், நிறைய தண்ணீர் குடியுங்கள்."
+            },
+            {
+                "speaker": "system",
+                "instruction_tamil": "டாக்டருக்கு நன்றி சொல்லுங்கள்.",
+                "options": [
+                    {
+                        "text": "Thank you, doctor. I will follow your advice.",
+                        "correct": true,
+                        "feedback": "Very polite response!"
+                    },
+                    {
+                        "text": "Okay bye.",
+                        "correct": false,
+                        "feedback": "டாக்டருக்கு நன்றி சொல்வது நல்லது"
+                    }
+                ]
+            }
+        ],
+        "vocabulary_used": [
+            "headache",
+            "fever",
+            "tired",
+            "medicine",
+            "rest",
+            "water"
+        ],
+        "tips": [
+            {
+                "tamil": "'I have a headache' - 'having' பயன்படுத்த வேண்டாம்",
+                "english": "Say 'I have a headache', not 'I am having headache'"
+            }
+        ]
+    },
+    {
+        "id": "interview_001",
+        "title_english": "Job Interview",
+        "title_tamil": "வேலை நேர்காணல்",
+        "icon": "💼",
+        "description_tamil": "வேலை நேர்காணலில் எப்படி பேசுவது, கேள்விகளுக்கு பதில் சொல்வது கற்றுக்கொள்வோம்",
+        "difficulty": "intermediate",
+        "estimated_time": 15,
+        "setting": "An office interview room",
+        "characters": [
+            "You (Candidate)",
+            "Interviewer"
+        ],
+        "objectives": [
+            "Greet professionally",
+            "Introduce yourself",
+            "Answer common questions",
+            "Ask questions"
+        ],
+        "dialogue": [
+            {
+                "speaker": "Interviewer",
+                "text": "Good morning! Please come in and have a seat.",
+                "tamil": "காலை வணக்கம்! உள்ளே வாருங்கள், உட்காருங்கள்."
+            },
+            {
+                "speaker": "system",
+                "instruction_tamil": "நேர்காணலாளரை வணக்கம் சொல்லுங்கள்.",
+                "options": [
+                    {
+                        "text": "Good morning, sir/madam. Thank you for this opportunity.",
+                        "correct": true,
+                        "feedback": "Professional and polite!"
+                    },
+                    {
+                        "text": "Hi.",
+                        "correct": false,
+                        "feedback": "நேர்காணலில் 'Good morning, sir/madam' சொல்வது நல்லது"
+                    }
+                ]
+            },
+            {
+                "speaker": "Interviewer",
+                "text": "Tell me about yourself.",
+                "tamil": "உங்களைப் பற்றி சொல்லுங்கள்."
+            },
+            {
+                "speaker": "system",
+                "instruction_tamil": "உங்களை அறிமுகப்படுத்துங்கள்.",
+                "options": [
+                    {
+                        "text": "My name is [Name]. I recently completed my studies in [Subject]. I am hardworking and eager to learn.",
+                        "correct": true,
+                        "feedback": "Excellent introduction!"
+                    },
+                    {
+                        "text": "I am [Name]. I studied.",
+                        "correct": false,
+                        "feedback": "மேலும் விவரங்கள் சேர்க்கவும்"
+                    }
+                ]
+            },
+            {
+                "speaker": "Interviewer",
+                "text": "Why do you want to work here?",
+                "tamil": "நீங்கள் ஏன் இங்கே வேலை செய்ய விரும்புகிறீர்கள்?"
+            },
+            {
+                "speaker": "system",
+                "instruction_tamil": "ஏன் இந்த வேலை வேண்டும் என்று சொல்லுங்கள்.",
+                "options": [
+                    {
+                        "text": "I want to learn and grow. This company has a good reputation and I can contribute my skills here.",
+                        "correct": true,
+                        "feedback": "Good answer showing motivation!"
+                    },
+                    {
+                        "text": "I need money.",
+                        "correct": false,
+                        "feedback": "நிறுவனம் பற்றி நல்ல விஷயங்கள் சொல்லுங்கள்"
+                    }
+                ]
+            },
+            {
+                "speaker": "Interviewer",
+                "text": "What are your strengths?",
+                "tamil": "உங்கள் பலங்கள் என்ன?"
+            },
+            {
+                "speaker": "system",
+                "instruction_tamil": "உங்கள் பலங்களை சொல்லுங்கள்.",
+                "options": [
+                    {
+                        "text": "I am a quick learner and I work well in a team. I am also punctual and responsible.",
+                        "correct": true,
+                        "feedback": "Great strengths to mention!"
+                    },
+                    {
+                        "text": "I am good.",
+                        "correct": false,
+                        "feedback": "குறிப்பிட்ட பலங்களை சொல்லுங்கள்"
+                    }
+                ]
+            },
+            {
+                "speaker": "Interviewer",
+                "text": "Do you have any questions for me?",
+                "tamil": "உங்களுக்கு ஏதேனும் கேள்விகள் இருக்கிறதா?"
+            },
+            {
+                "speaker": "system",
+                "instruction_tamil": "ஒரு கேள்வி கேளுங்கள்.",
+                "options": [
+                    {
+                        "text": "What would my daily responsibilities be?",
+                        "correct": true,
+                        "feedback": "Good question showing interest!"
+                    },
+                    {
+                        "text": "No questions.",
+                        "correct": false,
+                        "feedback": "கேள்வி கேட்பது ஆர்வத்தை காட்டும்"
+                    }
+                ]
+            }
+        ],
+        "vocabulary_used": [
+            "opportunity",
+            "hardworking",
+            "eager",
+            "strengths",
+            "responsibilities",
+            "punctual"
+        ],
+        "tips": [
+            {
+                "tamil": "நேர்காணலில் 'sir/madam' சேர்ப்பது மரியாதை",
+                "english": "Using 'sir/madam' shows respect in interviews"
+            },
+            {
+                "tamil": "குறிப்பிட்ட உதாரணங்களுடன் பதில் சொல்லுங்கள்",
+                "english": "Give specific examples in your answers"
+            }
+        ]
+    },
+    {
+        "id": "restaurant_001",
+        "title_english": "At a Restaurant",
+        "title_tamil": "உணவகத்தில்",
+        "icon": "🍽️",
+        "description_tamil": "உணவகத்தில் உணவு ஆர்டர் செய்வது, பில் கேட்பது கற்றுக்கொள்வோம்",
+        "difficulty": "beginner",
+        "estimated_time": 10,
+        "setting": "A restaurant",
+        "characters": [
+            "You (Customer)",
+            "Waiter"
+        ],
+        "objectives": [
+            "Get a table",
+            "Order food",
+            "Ask for the bill"
+        ],
+        "dialogue": [
+            {
+                "speaker": "Waiter",
+                "text": "Good evening! Welcome to our restaurant. Table for how many?",
+                "tamil": "மாலை வணக்கம்! எங்கள் உணவகத்திற்கு வரவேற்கிறோம். எத்தனை பேருக்கு மேசை?"
+            },
+            {
+                "speaker": "system",
+                "instruction_tamil": "இரண்டு பேருக்கு மேசை வேண்டும் என்று சொல்லுங்கள்.",
+                "options": [
+                    {
+                        "text": "Table for two, please.",
+                        "correct": true,
+                        "feedback": "Perfect!"
+                    },
+                    {
+                        "text": "Two.",
+                        "correct": false,
+                        "feedback": "'Table for two, please' என்று முழுமையாக சொல்லுங்கள்"
+                    }
+                ]
+            },
+            {
+                "speaker": "Waiter",
+                "text": "Right this way, please. Here is the menu.",
+                "tamil": "இந்த வழியில் வாருங்கள். இதோ மெனு."
+            },
+            {
+                "speaker": "Waiter",
+                "text": "Are you ready to order?",
+                "tamil": "ஆர்டர் செய்ய தயாரா?"
+            },
+            {
+                "speaker": "system",
+                "instruction_tamil": "ஆர்டர் செய்யுங்கள்.",
+                "options": [
+                    {
+                        "text": "Yes, I would like to have fried rice and a glass of water, please.",
+                        "correct": true,
+                        "feedback": "Excellent order!"
+                    },
+                    {
+                        "text": "Fried rice.",
+                        "correct": false,
+                        "feedback": "'I would like to have...' என்று மரியாதையாக சொல்லுங்கள்"
+                    }
+                ]
+            },
+            {
+                "speaker": "Waiter",
+                "text": "Anything else?",
+                "tamil": "வேறு ஏதாவது?"
+            },
+            {
+                "speaker": "system",
+                "instruction_tamil": "வேறு ஒன்றும் வேண்டாம் என்று சொல்லுங்கள்.",
+                "options": [
+                    {
+                        "text": "That will be all, thank you.",
+                        "correct": true,
+                        "feedback": "Polite response!"
+                    },
+                    {
+                        "text": "No.",
+                        "correct": false,
+                        "feedback": "'That will be all, thank you' மரியாதையாக இருக்கும்"
+                    }
+                ]
+            },
+            {
+                "speaker": "Waiter",
+                "text": "Here is your food. Enjoy your meal!",
+                "tamil": "இதோ உங்கள் உணவு. சாப்பிடுங்கள்!"
+            },
+            {
+                "speaker": "system",
+                "instruction_tamil": "சாப்பிட்ட பிறகு பில் கேளுங்கள்.",
+                "options": [
+                    {
+                        "text": "Can I have the bill, please?",
+                        "correct": true,
+                        "feedback": "Perfect way to ask!"
+                    },
+                    {
+                        "text": "Bill.",
+                        "correct": false,
+                        "feedback": "'Can I have the bill, please?' என்று கேளுங்கள்"
+                    }
+                ]
+            }
+        ],
+        "vocabulary_used": [
+            "table",
+            "menu",
+            "order",
+            "fried rice",
+            "bill",
+            "enjoy"
+        ],
+        "tips": [
+            {
+                "tamil": "'I would like to have...' என்பது மரியாதையான ஆர்டர் முறை",
+                "english": "'I would like to have...' is a polite way to order"
+            }
+        ]
+    },
+    {
+        "id": "friends_001",
+        "title_english": "Making Friends",
+        "title_tamil": "நண்பர்கள் சேர்த்தல்",
+        "icon": "🤝",
+        "description_tamil": "புதிய நபர்களை சந்திப்பது, நட்பு கொள்வது கற்றுக்கொள்வோம்",
+        "difficulty": "beginner",
+        "estimated_time": 10,
+        "setting": "A park or college campus",
+        "characters": [
+            "You",
+            "New Person"
+        ],
+        "objectives": [
+            "Start a conversation",
+            "Introduce yourself",
+            "Ask about them",
+            "Suggest staying in touch"
+        ],
+        "dialogue": [
+            {
+                "speaker": "system",
+                "instruction_tamil": "பூங்காவில் ஒரு நபரை பார்க்கிறீர்கள். உரையாடலை தொடங்குங்கள்.",
+                "options": [
+                    {
+                        "text": "Hi! Nice weather today, isn't it?",
+                        "correct": true,
+                        "feedback": "Great conversation starter!"
+                    },
+                    {
+                        "text": "Hello. What is your name?",
+                        "correct": false,
+                        "feedback": "small talk-ல் தொடங்குவது நல்லது"
+                    }
+                ]
+            },
+            {
+                "speaker": "New Person",
+                "text": "Yes, it's beautiful! Are you from around here?",
+                "tamil": "ஆமா, அழகாக இருக்கிறது! நீங்கள் இங்கிருந்து தானா?"
+            },
+            {
+                "speaker": "system",
+                "instruction_tamil": "உங்களை அறிமுகப்படுத்துங்கள்.",
+                "options": [
+                    {
+                        "text": "I'm [Name]. I live nearby. I often come here for a walk. What about you?",
+                        "correct": true,
+                        "feedback": "Good introduction with follow-up question!"
+                    },
+                    {
+                        "text": "Yes.",
+                        "correct": false,
+                        "feedback": "மேலும் விவரங்கள் சேர்த்து, திரும்ப கேள்வி கேளுங்கள்"
+                    }
+                ]
+            },
+            {
+                "speaker": "New Person",
+                "text": "I'm [Name]. I just moved here last month. I'm still exploring the area.",
+                "tamil": "நான் [பெயர்]. கடந்த மாதம் இங்கே வந்தேன். இன்னும் இந்த பகுதியை ஆராய்ந்து கொண்டிருக்கிறேன்."
+            },
+            {
+                "speaker": "system",
+                "instruction_tamil": "அவர்களுக்கு உதவ முன்வாருங்கள்.",
+                "options": [
+                    {
+                        "text": "Oh, welcome! If you need any help finding places, feel free to ask me.",
+                        "correct": true,
+                        "feedback": "Friendly and helpful!"
+                    },
+                    {
+                        "text": "Okay.",
+                        "correct": false,
+                        "feedback": "நட்பாக உதவ முன்வருவது நல்லது"
+                    }
+                ]
+            },
+            {
+                "speaker": "New Person",
+                "text": "That's very kind of you! Thank you!",
+                "tamil": "மிக்க நன்றி! நீங்கள் மிகவும் அன்பானவர்!"
+            },
+            {
+                "speaker": "system",
+                "instruction_tamil": "தொடர்பில் இருக்க சொல்லுங்கள்.",
+                "options": [
+                    {
+                        "text": "It was nice meeting you! Would you like to exchange phone numbers?",
+                        "correct": true,
+                        "feedback": "Great way to stay connected!"
+                    },
+                    {
+                        "text": "Bye.",
+                        "correct": false,
+                        "feedback": "தொடர்பில் இருக்க கேட்பது நல்லது"
+                    }
+                ]
+            },
+            {
+                "speaker": "New Person",
+                "text": "Sure! Here's my number. Let's meet again sometime!",
+                "tamil": "சரி! இதோ என் நம்பர். மீண்டும் சந்திப்போம்!"
+            }
+        ],
+        "vocabulary_used": [
+            "weather",
+            "nearby",
+            "moved",
+            "exploring",
+            "help",
+            "exchange"
+        ],
+        "tips": [
+            {
+                "tamil": "Small talk (வானிலை, இடம்) உடன் உரையாடலை தொடங்குவது எளிது",
+                "english": "Starting with small talk (weather, place) makes conversation easier"
+            },
+            {
+                "tamil": "திரும்ப கேள்வி கேட்பது ஆர்வம் காட்டும்",
+                "english": "Asking questions back shows interest"
+            }
+        ]
+    }
+]
