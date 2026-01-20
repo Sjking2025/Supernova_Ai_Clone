@@ -1,0 +1,617 @@
+{
+    "id": "hospital",
+    "name": "Hospital English",
+    "nameTamil": "மருத்துவமனை ஆங்கிலம்",
+    "icon": "🏥",
+    "description": "Essential words for medical situations",
+    "descriptionTamil": "மருத்துவ சூழ்நிலைகளுக்கு அத்தியாவசிய சொற்கள்",
+    "totalWords": 40,
+    "categories": [
+        "symptoms",
+        "body",
+        "treatment",
+        "general"
+    ],
+    "words": [
+        {
+            "id": "hos_001",
+            "word": "doctor",
+            "tamil": "மருத்துவர்",
+            "pronunciation": "DOK-ter",
+            "category": "general",
+            "sentences": [
+                "I need to see a doctor.",
+                "The doctor will see you now."
+            ],
+            "sentencesTamil": [
+                "நான் மருத்துவரை பார்க்க வேண்டும்.",
+                "மருத்துவர் இப்போது உங்களை பார்ப்பார்."
+            ]
+        },
+        {
+            "id": "hos_002",
+            "word": "nurse",
+            "tamil": "செவிலியர்",
+            "pronunciation": "nurs",
+            "category": "general",
+            "sentences": [
+                "The nurse will help you.",
+                "Please call the nurse."
+            ],
+            "sentencesTamil": [
+                "செவிலியர் உங்களுக்கு உதவுவார்.",
+                "செவிலியரை அழைக்கவும்."
+            ]
+        },
+        {
+            "id": "hos_003",
+            "word": "patient",
+            "tamil": "நோயாளி",
+            "pronunciation": "PAY-shent",
+            "category": "general",
+            "sentences": [
+                "The patient is resting.",
+                "I am a new patient."
+            ],
+            "sentencesTamil": [
+                "நோயாளி ஓய்வெடுக்கிறார்.",
+                "நான் புதிய நோயாளி."
+            ]
+        },
+        {
+            "id": "hos_004",
+            "word": "appointment",
+            "tamil": "சந்திப்பு",
+            "pronunciation": "uh-POINT-ment",
+            "category": "general",
+            "sentences": [
+                "I have an appointment at 3 PM.",
+                "Can I book an appointment?"
+            ],
+            "sentencesTamil": [
+                "மாலை 3 மணிக்கு சந்திப்பு உள்ளது.",
+                "சந்திப்பு பதிவு செய்யலாமா?"
+            ]
+        },
+        {
+            "id": "hos_005",
+            "word": "fever",
+            "tamil": "காய்ச்சல்",
+            "pronunciation": "FEE-ver",
+            "category": "symptoms",
+            "sentences": [
+                "I have a fever.",
+                "The fever is high."
+            ],
+            "sentencesTamil": [
+                "எனக்கு காய்ச்சல் இருக்கிறது.",
+                "காய்ச்சல் அதிகமாக உள்ளது."
+            ]
+        },
+        {
+            "id": "hos_006",
+            "word": "headache",
+            "tamil": "தலைவலி",
+            "pronunciation": "HED-ayk",
+            "category": "symptoms",
+            "sentences": [
+                "I have a headache.",
+                "The headache is severe."
+            ],
+            "sentencesTamil": [
+                "எனக்கு தலைவலி இருக்கிறது.",
+                "தலைவலி கடுமையாக உள்ளது."
+            ]
+        },
+        {
+            "id": "hos_007",
+            "word": "cough",
+            "tamil": "இருமல்",
+            "pronunciation": "kof",
+            "category": "symptoms",
+            "sentences": [
+                "I have a bad cough.",
+                "The cough is getting worse."
+            ],
+            "sentencesTamil": [
+                "எனக்கு மோசமான இருமல் இருக்கிறது.",
+                "இருமல் மோசமாகிறது."
+            ]
+        },
+        {
+            "id": "hos_008",
+            "word": "cold",
+            "tamil": "சளி",
+            "pronunciation": "kohld",
+            "category": "symptoms",
+            "sentences": [
+                "I caught a cold.",
+                "I have a cold."
+            ],
+            "sentencesTamil": [
+                "எனக்கு சளி பிடித்தது.",
+                "எனக்கு சளி இருக்கிறது."
+            ]
+        },
+        {
+            "id": "hos_009",
+            "word": "pain",
+            "tamil": "வலி",
+            "pronunciation": "payn",
+            "category": "symptoms",
+            "sentences": [
+                "I feel pain here.",
+                "The pain is sharp."
+            ],
+            "sentencesTamil": [
+                "இங்கே வலிக்கிறது.",
+                "வலி கூர்மையாக உள்ளது."
+            ]
+        },
+        {
+            "id": "hos_010",
+            "word": "medicine",
+            "tamil": "மருந்து",
+            "pronunciation": "MED-i-sin",
+            "category": "treatment",
+            "sentences": [
+                "Please take this medicine.",
+                "This medicine will help."
+            ],
+            "sentencesTamil": [
+                "இந்த மருந்தை எடுங்கள்.",
+                "இந்த மருந்து உதவும்."
+            ]
+        },
+        {
+            "id": "hos_011",
+            "word": "tablet",
+            "tamil": "மாத்திரை",
+            "pronunciation": "TAB-let",
+            "category": "treatment",
+            "sentences": [
+                "Take one tablet daily.",
+                "How many tablets should I take?"
+            ],
+            "sentencesTamil": [
+                "தினமும் ஒரு மாத்திரை எடுங்கள்.",
+                "எத்தனை மாத்திரை எடுக்க வேண்டும்?"
+            ]
+        },
+        {
+            "id": "hos_012",
+            "word": "injection",
+            "tamil": "ஊசி",
+            "pronunciation": "in-JEK-shun",
+            "category": "treatment",
+            "sentences": [
+                "You need an injection.",
+                "The injection won't hurt."
+            ],
+            "sentencesTamil": [
+                "உங்களுக்கு ஊசி தேவை.",
+                "ஊசி வலிக்காது."
+            ]
+        },
+        {
+            "id": "hos_013",
+            "word": "prescription",
+            "tamil": "மருந்து சீட்டு",
+            "pronunciation": "pri-SKRIP-shun",
+            "category": "treatment",
+            "sentences": [
+                "Here is your prescription.",
+                "I need a prescription."
+            ],
+            "sentencesTamil": [
+                "இதோ உங்கள் மருந்து சீட்டு.",
+                "எனக்கு மருந்து சீட்டு வேண்டும்."
+            ]
+        },
+        {
+            "id": "hos_014",
+            "word": "test",
+            "tamil": "பரிசோதனை",
+            "pronunciation": "test",
+            "category": "treatment",
+            "sentences": [
+                "You need a blood test.",
+                "The test results are ready."
+            ],
+            "sentencesTamil": [
+                "இரத்த பரிசோதனை தேவை.",
+                "பரிசோதனை முடிவுகள் தயார்."
+            ]
+        },
+        {
+            "id": "hos_015",
+            "word": "hospital",
+            "tamil": "மருத்துவமனை",
+            "pronunciation": "HOS-pi-tul",
+            "category": "general",
+            "sentences": [
+                "Where is the hospital?",
+                "He is in the hospital."
+            ],
+            "sentencesTamil": [
+                "மருத்துவமனை எங்கே?",
+                "அவர் மருத்துவமனையில் இருக்கிறார்."
+            ]
+        },
+        {
+            "id": "hos_016",
+            "word": "emergency",
+            "tamil": "அவசரம்",
+            "pronunciation": "i-MUR-jen-see",
+            "category": "general",
+            "sentences": [
+                "This is an emergency.",
+                "Where is the emergency room?"
+            ],
+            "sentencesTamil": [
+                "இது அவசரம்.",
+                "அவசர அறை எங்கே?"
+            ]
+        },
+        {
+            "id": "hos_017",
+            "word": "ambulance",
+            "tamil": "ஆம்புலன்ஸ்",
+            "pronunciation": "AM-byoo-lans",
+            "category": "general",
+            "sentences": [
+                "Call an ambulance!",
+                "The ambulance is coming."
+            ],
+            "sentencesTamil": [
+                "ஆம்புலன்ஸ் அழையுங்கள்!",
+                "ஆம்புலன்ஸ் வருகிறது."
+            ]
+        },
+        {
+            "id": "hos_018",
+            "word": "stomach",
+            "tamil": "வயிறு",
+            "pronunciation": "STUM-uk",
+            "category": "body",
+            "sentences": [
+                "My stomach hurts.",
+                "I have stomach pain."
+            ],
+            "sentencesTamil": [
+                "என் வயிறு வலிக்கிறது.",
+                "எனக்கு வயிற்று வலி."
+            ]
+        },
+        {
+            "id": "hos_019",
+            "word": "chest",
+            "tamil": "மார்பு",
+            "pronunciation": "chest",
+            "category": "body",
+            "sentences": [
+                "I have chest pain.",
+                "My chest feels tight."
+            ],
+            "sentencesTamil": [
+                "எனக்கு மார்பு வலி.",
+                "என் மார்பு இறுக்கமாக உணர்கிறது."
+            ]
+        },
+        {
+            "id": "hos_020",
+            "word": "throat",
+            "tamil": "தொண்டை",
+            "pronunciation": "throht",
+            "category": "body",
+            "sentences": [
+                "I have a sore throat.",
+                "My throat hurts."
+            ],
+            "sentencesTamil": [
+                "எனக்கு தொண்டை வலி.",
+                "என் தொண்டை வலிக்கிறது."
+            ]
+        },
+        {
+            "id": "hos_021",
+            "word": "allergy",
+            "tamil": "ஒவ்வாமை",
+            "pronunciation": "AL-er-jee",
+            "category": "symptoms",
+            "sentences": [
+                "I have an allergy.",
+                "I am allergic to dust."
+            ],
+            "sentencesTamil": [
+                "எனக்கு ஒவ்வாமை உள்ளது.",
+                "எனக்கு தூசி ஒவ்வாமை."
+            ]
+        },
+        {
+            "id": "hos_022",
+            "word": "dizzy",
+            "tamil": "தலைசுற்றல்",
+            "pronunciation": "DIZ-ee",
+            "category": "symptoms",
+            "sentences": [
+                "I feel dizzy.",
+                "I am feeling dizzy."
+            ],
+            "sentencesTamil": [
+                "எனக்கு தலைசுற்றுகிறது.",
+                "தலைசுற்றல் உணர்கிறேன்."
+            ]
+        },
+        {
+            "id": "hos_023",
+            "word": "vomit",
+            "tamil": "வாந்தி",
+            "pronunciation": "VOM-it",
+            "category": "symptoms",
+            "sentences": [
+                "I feel like vomiting.",
+                "I vomited twice."
+            ],
+            "sentencesTamil": [
+                "வாந்தி வருவது போல் இருக்கிறது.",
+                "இரண்டு முறை வாந்தி எடுத்தேன்."
+            ]
+        },
+        {
+            "id": "hos_024",
+            "word": "breathe",
+            "tamil": "சுவாசி",
+            "pronunciation": "breeth",
+            "category": "symptoms",
+            "sentences": [
+                "I cannot breathe properly.",
+                "Breathe slowly."
+            ],
+            "sentencesTamil": [
+                "சரியாக சுவாசிக்க முடியவில்லை.",
+                "மெதுவாக சுவாசியுங்கள்."
+            ]
+        },
+        {
+            "id": "hos_025",
+            "word": "blood",
+            "tamil": "இரத்தம்",
+            "pronunciation": "blud",
+            "category": "body",
+            "sentences": [
+                "I need a blood test.",
+                "There is some blood."
+            ],
+            "sentencesTamil": [
+                "இரத்த பரிசோதனை தேவை.",
+                "கொஞ்சம் இரத்தம் இருக்கிறது."
+            ]
+        },
+        {
+            "id": "hos_026",
+            "word": "bandage",
+            "tamil": "கட்டு",
+            "pronunciation": "BAN-dij",
+            "category": "treatment",
+            "sentences": [
+                "I need a bandage.",
+                "The nurse applied a bandage."
+            ],
+            "sentencesTamil": [
+                "எனக்கு கட்டு தேவை.",
+                "செவிலியர் கட்டு போட்டார்."
+            ]
+        },
+        {
+            "id": "hos_027",
+            "word": "wound",
+            "tamil": "காயம்",
+            "pronunciation": "woond",
+            "category": "symptoms",
+            "sentences": [
+                "I have a wound.",
+                "Clean the wound first."
+            ],
+            "sentencesTamil": [
+                "எனக்கு காயம் உள்ளது.",
+                "முதலில் காயத்தை சுத்தம் செய்யுங்கள்."
+            ]
+        },
+        {
+            "id": "hos_028",
+            "word": "rest",
+            "tamil": "ஓய்வு",
+            "pronunciation": "rest",
+            "category": "treatment",
+            "sentences": [
+                "You need rest.",
+                "Take complete rest."
+            ],
+            "sentencesTamil": [
+                "உங்களுக்கு ஓய்வு தேவை.",
+                "முழு ஓய்வு எடுங்கள்."
+            ]
+        },
+        {
+            "id": "hos_029",
+            "word": "recover",
+            "tamil": "குணமாகு",
+            "pronunciation": "ri-KUV-er",
+            "category": "treatment",
+            "sentences": [
+                "You will recover soon.",
+                "I am recovering well."
+            ],
+            "sentencesTamil": [
+                "நீங்கள் விரைவில் குணமாவீர்கள்.",
+                "நான் நன்றாக குணமாகிக்கொண்டிருக்கிறேன்."
+            ]
+        },
+        {
+            "id": "hos_030",
+            "word": "operation",
+            "tamil": "அறுவை சிகிச்சை",
+            "pronunciation": "op-er-AY-shun",
+            "category": "treatment",
+            "sentences": [
+                "You need an operation.",
+                "The operation was successful."
+            ],
+            "sentencesTamil": [
+                "அறுவை சிகிச்சை தேவை.",
+                "அறுவை சிகிச்சை வெற்றிகரமாக முடிந்தது."
+            ]
+        },
+        {
+            "id": "hos_031",
+            "word": "admit",
+            "tamil": "அனுமதி",
+            "pronunciation": "ad-MIT",
+            "category": "general",
+            "sentences": [
+                "We need to admit you.",
+                "I was admitted yesterday."
+            ],
+            "sentencesTamil": [
+                "உங்களை அனுமதிக்க வேண்டும்.",
+                "நேற்று அனுமதிக்கப்பட்டேன்."
+            ]
+        },
+        {
+            "id": "hos_032",
+            "word": "discharge",
+            "tamil": "டிஸ்சார்ஜ்",
+            "pronunciation": "dis-CHARJ",
+            "category": "general",
+            "sentences": [
+                "When will I be discharged?",
+                "You can be discharged today."
+            ],
+            "sentencesTamil": [
+                "எப்போது டிஸ்சார்ஜ் ஆவேன்?",
+                "இன்று டிஸ்சார்ஜ் ஆகலாம்."
+            ]
+        },
+        {
+            "id": "hos_033",
+            "word": "report",
+            "tamil": "அறிக்கை",
+            "pronunciation": "ri-PORT",
+            "category": "treatment",
+            "sentences": [
+                "Your report is normal.",
+                "Collect your report tomorrow."
+            ],
+            "sentencesTamil": [
+                "உங்கள் அறிக்கை சாதாரணமாக உள்ளது.",
+                "நாளை அறிக்கை வாங்குங்கள்."
+            ]
+        },
+        {
+            "id": "hos_034",
+            "word": "pharmacy",
+            "tamil": "மருந்தகம்",
+            "pronunciation": "FAR-muh-see",
+            "category": "general",
+            "sentences": [
+                "Where is the pharmacy?",
+                "Get medicines from the pharmacy."
+            ],
+            "sentencesTamil": [
+                "மருந்தகம் எங்கே?",
+                "மருந்தகத்தில் மருந்து வாங்குங்கள்."
+            ]
+        },
+        {
+            "id": "hos_035",
+            "word": "insurance",
+            "tamil": "காப்பீடு",
+            "pronunciation": "in-SHOOR-uns",
+            "category": "general",
+            "sentences": [
+                "Do you have insurance?",
+                "Show your insurance card."
+            ],
+            "sentencesTamil": [
+                "உங்களுக்கு காப்பீடு இருக்கிறதா?",
+                "காப்பீடு அட்டையை காட்டுங்கள்."
+            ]
+        },
+        {
+            "id": "hos_036",
+            "word": "symptom",
+            "tamil": "அறிகுறி",
+            "pronunciation": "SIMP-tum",
+            "category": "symptoms",
+            "sentences": [
+                "What are your symptoms?",
+                "I have these symptoms."
+            ],
+            "sentencesTamil": [
+                "உங்கள் அறிகுறிகள் என்ன?",
+                "இந்த அறிகுறிகள் உள்ளன."
+            ]
+        },
+        {
+            "id": "hos_037",
+            "word": "temperature",
+            "tamil": "வெப்பநிலை",
+            "pronunciation": "TEM-per-uh-chur",
+            "category": "symptoms",
+            "sentences": [
+                "Let me check your temperature.",
+                "My temperature is high."
+            ],
+            "sentencesTamil": [
+                "வெப்பநிலை பார்க்கிறேன்.",
+                "என் வெப்பநிலை அதிகமாக உள்ளது."
+            ]
+        },
+        {
+            "id": "hos_038",
+            "word": "diagnosis",
+            "tamil": "நோய் கண்டறிதல்",
+            "pronunciation": "dy-ug-NOH-sis",
+            "category": "treatment",
+            "sentences": [
+                "What is the diagnosis?",
+                "The diagnosis is confirmed."
+            ],
+            "sentencesTamil": [
+                "நோய் கண்டறிதல் என்ன?",
+                "நோய் கண்டறிதல் உறுதி."
+            ]
+        },
+        {
+            "id": "hos_039",
+            "word": "treatment",
+            "tamil": "சிகிச்சை",
+            "pronunciation": "TREET-ment",
+            "category": "treatment",
+            "sentences": [
+                "What treatment do I need?",
+                "The treatment is working."
+            ],
+            "sentencesTamil": [
+                "என்ன சிகிச்சை தேவை?",
+                "சிகிச்சை வேலை செய்கிறது."
+            ]
+        },
+        {
+            "id": "hos_040",
+            "word": "healthy",
+            "tamil": "ஆரோக்கியம்",
+            "pronunciation": "HEL-thee",
+            "category": "general",
+            "sentences": [
+                "Stay healthy!",
+                "I want to be healthy."
+            ],
+            "sentencesTamil": [
+                "ஆரோக்கியமாக இருங்கள்!",
+                "ஆரோக்கியமாக இருக்க விரும்புகிறேன்."
+            ]
+        }
+    ]
+}

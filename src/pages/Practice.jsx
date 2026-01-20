@@ -1,6 +1,7 @@
 import { useState, useRef, useEffect } from 'react'
 import aiTutor from '../utils/aiTutor'
 import speechHandler from '../utils/speechHandler'
+import GrammarInput from '../components/GrammarInput'
 
 export default function Practice() {
   const [messages, setMessages] = useState([

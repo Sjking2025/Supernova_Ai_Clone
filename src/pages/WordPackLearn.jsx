@@ -6,8 +6,16 @@ import speechHandler from '../utils/speechHandler'
 
 // Import word packs
 import officePack from '../data/wordpacks/office.json'
+import hospitalPack from '../data/wordpacks/hospital.json'
+import shoppingPack from '../data/wordpacks/shopping.json'
+import travelPack from '../data/wordpacks/travel.json'
 
-const wordPacks = { office: officePack }
+const wordPacks = { 
+  office: officePack, 
+  hospital: hospitalPack, 
+  shopping: shoppingPack, 
+  travel: travelPack 
+}
 
 export default function WordPackLearn() {
   const { packId } = useParams()

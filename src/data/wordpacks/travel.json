@@ -1,0 +1,542 @@
+{
+    "id": "travel",
+    "name": "Travel English",
+    "nameTamil": "பயண ஆங்கிலம்",
+    "icon": "✈️",
+    "description": "Essential words for travel situations",
+    "descriptionTamil": "பயண சூழ்நிலைகளுக்கு அத்தியாவசிய சொற்கள்",
+    "totalWords": 35,
+    "categories": [
+        "transport",
+        "hotel",
+        "directions",
+        "general"
+    ],
+    "words": [
+        {
+            "id": "trav_001",
+            "word": "ticket",
+            "tamil": "டிக்கெட்",
+            "pronunciation": "TIK-et",
+            "category": "transport",
+            "sentences": [
+                "I need a ticket.",
+                "Where can I buy a ticket?"
+            ],
+            "sentencesTamil": [
+                "எனக்கு டிக்கெட் வேண்டும்.",
+                "டிக்கெட் எங்கே வாங்கலாம்?"
+            ]
+        },
+        {
+            "id": "trav_002",
+            "word": "station",
+            "tamil": "நிலையம்",
+            "pronunciation": "STAY-shun",
+            "category": "transport",
+            "sentences": [
+                "Where is the bus station?",
+                "The train station is nearby."
+            ],
+            "sentencesTamil": [
+                "பேருந்து நிலையம் எங்கே?",
+                "ரயில் நிலையம் அருகில் உள்ளது."
+            ]
+        },
+        {
+            "id": "trav_003",
+            "word": "airport",
+            "tamil": "விமான நிலையம்",
+            "pronunciation": "AIR-port",
+            "category": "transport",
+            "sentences": [
+                "Take me to the airport.",
+                "The airport is far."
+            ],
+            "sentencesTamil": [
+                "விமான நிலையத்திற்கு அழைத்துச் செல்லுங்கள்.",
+                "விமான நிலையம் தூரம்."
+            ]
+        },
+        {
+            "id": "trav_004",
+            "word": "platform",
+            "tamil": "பிளாட்பார்ம்",
+            "pronunciation": "PLAT-form",
+            "category": "transport",
+            "sentences": [
+                "Which platform?",
+                "The train is on platform 2."
+            ],
+            "sentencesTamil": [
+                "எந்த பிளாட்பார்ம்?",
+                "ரயில் பிளாட்பார்ம் 2-ல் உள்ளது."
+            ]
+        },
+        {
+            "id": "trav_005",
+            "word": "departure",
+            "tamil": "புறப்படுதல்",
+            "pronunciation": "di-PAR-chur",
+            "category": "transport",
+            "sentences": [
+                "What is the departure time?",
+                "Departure is at 10 AM."
+            ],
+            "sentencesTamil": [
+                "புறப்படும் நேரம் என்ன?",
+                "காலை 10 மணிக்கு புறப்படும்."
+            ]
+        },
+        {
+            "id": "trav_006",
+            "word": "arrival",
+            "tamil": "வருகை",
+            "pronunciation": "uh-RY-vul",
+            "category": "transport",
+            "sentences": [
+                "What is the arrival time?",
+                "Arrival is at 5 PM."
+            ],
+            "sentencesTamil": [
+                "வருகை நேரம் என்ன?",
+                "மாலை 5 மணிக்கு வரும்."
+            ]
+        },
+        {
+            "id": "trav_007",
+            "word": "delay",
+            "tamil": "தாமதம்",
+            "pronunciation": "di-LAY",
+            "category": "transport",
+            "sentences": [
+                "Is there a delay?",
+                "The flight is delayed."
+            ],
+            "sentencesTamil": [
+                "தாமதம் உள்ளதா?",
+                "விமானம் தாமதமாகிறது."
+            ]
+        },
+        {
+            "id": "trav_008",
+            "word": "cancel",
+            "tamil": "ரத்து",
+            "pronunciation": "KAN-sel",
+            "category": "transport",
+            "sentences": [
+                "Is the flight cancelled?",
+                "I want to cancel my ticket."
+            ],
+            "sentencesTamil": [
+                "விமானம் ரத்தா?",
+                "டிக்கெட் ரத்து செய்ய விரும்புகிறேன்."
+            ]
+        },
+        {
+            "id": "trav_009",
+            "word": "luggage",
+            "tamil": "சாமான்கள்",
+            "pronunciation": "LUG-ij",
+            "category": "transport",
+            "sentences": [
+                "Where is my luggage?",
+                "I have two pieces of luggage."
+            ],
+            "sentencesTamil": [
+                "என் சாமான்கள் எங்கே?",
+                "என்னிடம் இரண்டு சாமான்கள் உள்ளன."
+            ]
+        },
+        {
+            "id": "trav_010",
+            "word": "passport",
+            "tamil": "பாஸ்போர்ட்",
+            "pronunciation": "PAS-port",
+            "category": "general",
+            "sentences": [
+                "Show your passport.",
+                "My passport is valid."
+            ],
+            "sentencesTamil": [
+                "பாஸ்போர்ட் காட்டுங்கள்.",
+                "என் பாஸ்போர்ட் செல்லுபடியாகும்."
+            ]
+        },
+        {
+            "id": "trav_011",
+            "word": "hotel",
+            "tamil": "ஹோட்டல்",
+            "pronunciation": "hoh-TEL",
+            "category": "hotel",
+            "sentences": [
+                "I booked a hotel.",
+                "Which hotel are you staying?"
+            ],
+            "sentencesTamil": [
+                "ஹோட்டல் புக் செய்தேன்.",
+                "எந்த ஹோட்டலில் தங்குகிறீர்கள்?"
+            ]
+        },
+        {
+            "id": "trav_012",
+            "word": "room",
+            "tamil": "அறை",
+            "pronunciation": "room",
+            "category": "hotel",
+            "sentences": [
+                "I need a room.",
+                "The room is nice."
+            ],
+            "sentencesTamil": [
+                "எனக்கு அறை வேண்டும்.",
+                "அறை நன்றாக உள்ளது."
+            ]
+        },
+        {
+            "id": "trav_013",
+            "word": "reservation",
+            "tamil": "முன்பதிவு",
+            "pronunciation": "rez-er-VAY-shun",
+            "category": "hotel",
+            "sentences": [
+                "I have a reservation.",
+                "I want to make a reservation."
+            ],
+            "sentencesTamil": [
+                "என்னிடம் முன்பதிவு உள்ளது.",
+                "முன்பதிவு செய்ய விரும்புகிறேன்."
+            ]
+        },
+        {
+            "id": "trav_014",
+            "word": "check-in",
+            "tamil": "செக்-இன்",
+            "pronunciation": "CHEK-in",
+            "category": "hotel",
+            "sentences": [
+                "What time is check-in?",
+                "I want to check in."
+            ],
+            "sentencesTamil": [
+                "செக்-இன் நேரம் என்ன?",
+                "செக்-இன் செய்ய விரும்புகிறேன்."
+            ]
+        },
+        {
+            "id": "trav_015",
+            "word": "check-out",
+            "tamil": "செக்-அவுட்",
+            "pronunciation": "CHEK-owt",
+            "category": "hotel",
+            "sentences": [
+                "What time is check-out?",
+                "I want to check out."
+            ],
+            "sentencesTamil": [
+                "செக்-அவுட் நேரம் என்ன?",
+                "செக்-அவுட் செய்ய விரும்புகிறேன்."
+            ]
+        },
+        {
+            "id": "trav_016",
+            "word": "left",
+            "tamil": "இடது",
+            "pronunciation": "left",
+            "category": "directions",
+            "sentences": [
+                "Turn left.",
+                "It is on the left."
+            ],
+            "sentencesTamil": [
+                "இடதுபுறம் திரும்புங்கள்.",
+                "இடதுபுறம் உள்ளது."
+            ]
+        },
+        {
+            "id": "trav_017",
+            "word": "right",
+            "tamil": "வலது",
+            "pronunciation": "ryt",
+            "category": "directions",
+            "sentences": [
+                "Turn right.",
+                "It is on the right."
+            ],
+            "sentencesTamil": [
+                "வலதுபுறம் திரும்புங்கள்.",
+                "வலதுபுறம் உள்ளது."
+            ]
+        },
+        {
+            "id": "trav_018",
+            "word": "straight",
+            "tamil": "நேராக",
+            "pronunciation": "strayt",
+            "category": "directions",
+            "sentences": [
+                "Go straight.",
+                "Walk straight for 100 meters."
+            ],
+            "sentencesTamil": [
+                "நேராக செல்லுங்கள்.",
+                "100 மீட்டர் நேராக நடையுங்கள்."
+            ]
+        },
+        {
+            "id": "trav_019",
+            "word": "near",
+            "tamil": "அருகில்",
+            "pronunciation": "neer",
+            "category": "directions",
+            "sentences": [
+                "Is it near?",
+                "The station is near."
+            ],
+            "sentencesTamil": [
+                "அருகில் உள்ளதா?",
+                "நிலையம் அருகில் உள்ளது."
+            ]
+        },
+        {
+            "id": "trav_020",
+            "word": "far",
+            "tamil": "தூரம்",
+            "pronunciation": "far",
+            "category": "directions",
+            "sentences": [
+                "Is it far?",
+                "It is not very far."
+            ],
+            "sentencesTamil": [
+                "தூரமா?",
+                "மிகவும் தூரம் இல்லை."
+            ]
+        },
+        {
+            "id": "trav_021",
+            "word": "map",
+            "tamil": "வரைபடம்",
+            "pronunciation": "map",
+            "category": "general",
+            "sentences": [
+                "Do you have a map?",
+                "Show me on the map."
+            ],
+            "sentencesTamil": [
+                "வரைபடம் உள்ளதா?",
+                "வரைபடத்தில் காட்டுங்கள்."
+            ]
+        },
+        {
+            "id": "trav_022",
+            "word": "taxi",
+            "tamil": "டாக்ஸி",
+            "pronunciation": "TAK-see",
+            "category": "transport",
+            "sentences": [
+                "I need a taxi.",
+                "Call a taxi please."
+            ],
+            "sentencesTamil": [
+                "எனக்கு டாக்ஸி வேண்டும்.",
+                "டாக்ஸி அழைக்கவும்."
+            ]
+        },
+        {
+            "id": "trav_023",
+            "word": "bus",
+            "tamil": "பேருந்து",
+            "pronunciation": "bus",
+            "category": "transport",
+            "sentences": [
+                "Which bus goes to...?",
+                "The bus is full."
+            ],
+            "sentencesTamil": [
+                "எந்த பேருந்து... போகும்?",
+                "பேருந்து நிரம்பியுள்ளது."
+            ]
+        },
+        {
+            "id": "trav_024",
+            "word": "train",
+            "tamil": "ரயில்",
+            "pronunciation": "trayn",
+            "category": "transport",
+            "sentences": [
+                "When is the next train?",
+                "The train is late."
+            ],
+            "sentencesTamil": [
+                "அடுத்த ரயில் எப்போது?",
+                "ரயில் தாமதமாகிறது."
+            ]
+        },
+        {
+            "id": "trav_025",
+            "word": "flight",
+            "tamil": "விமானம்",
+            "pronunciation": "flyt",
+            "category": "transport",
+            "sentences": [
+                "My flight is at 6 PM.",
+                "The flight takes 2 hours."
+            ],
+            "sentencesTamil": [
+                "என் விமானம் மாலை 6 மணிக்கு.",
+                "விமானம் 2 மணி நேரம் ஆகும்."
+            ]
+        },
+        {
+            "id": "trav_026",
+            "word": "seat",
+            "tamil": "இருக்கை",
+            "pronunciation": "seet",
+            "category": "transport",
+            "sentences": [
+                "Is this seat free?",
+                "I want a window seat."
+            ],
+            "sentencesTamil": [
+                "இந்த இருக்கை காலியா?",
+                "ஜன்னல் இருக்கை வேண்டும்."
+            ]
+        },
+        {
+            "id": "trav_027",
+            "word": "safe",
+            "tamil": "பாதுகாப்பான",
+            "pronunciation": "sayf",
+            "category": "general",
+            "sentences": [
+                "Is it safe?",
+                "Keep your belongings safe."
+            ],
+            "sentencesTamil": [
+                "இது பாதுகாப்பானதா?",
+                "உங்கள் பொருட்களை பாதுகாப்பாக வைக்கவும்."
+            ]
+        },
+        {
+            "id": "trav_028",
+            "word": "lost",
+            "tamil": "தொலைந்த",
+            "pronunciation": "lost",
+            "category": "general",
+            "sentences": [
+                "I am lost.",
+                "I lost my bag."
+            ],
+            "sentencesTamil": [
+                "நான் வழி தவறிவிட்டேன்.",
+                "என் பை தொலைந்துவிட்டது."
+            ]
+        },
+        {
+            "id": "trav_029",
+            "word": "help",
+            "tamil": "உதவி",
+            "pronunciation": "help",
+            "category": "general",
+            "sentences": [
+                "Can you help me?",
+                "I need help."
+            ],
+            "sentencesTamil": [
+                "எனக்கு உதவ முடியுமா?",
+                "எனக்கு உதவி வேண்டும்."
+            ]
+        },
+        {
+            "id": "trav_030",
+            "word": "tourist",
+            "tamil": "சுற்றுலா பயணி",
+            "pronunciation": "TOOR-ist",
+            "category": "general",
+            "sentences": [
+                "I am a tourist.",
+                "Is there a tourist guide?"
+            ],
+            "sentencesTamil": [
+                "நான் சுற்றுலா பயணி.",
+                "சுற்றுலா வழிகாட்டி உள்ளதா?"
+            ]
+        },
+        {
+            "id": "trav_031",
+            "word": "visit",
+            "tamil": "பார்வை",
+            "pronunciation": "VIZ-it",
+            "category": "general",
+            "sentences": [
+                "I want to visit...",
+                "This is my first visit."
+            ],
+            "sentencesTamil": [
+                "நான் ... பார்க்க விரும்புகிறேன்.",
+                "இது என் முதல் பார்வை."
+            ]
+        },
+        {
+            "id": "trav_032",
+            "word": "photo",
+            "tamil": "புகைப்படம்",
+            "pronunciation": "FOH-toh",
+            "category": "general",
+            "sentences": [
+                "Can I take a photo?",
+                "Please take my photo."
+            ],
+            "sentencesTamil": [
+                "புகைப்படம் எடுக்கலாமா?",
+                "என் புகைப்படம் எடுங்கள்."
+            ]
+        },
+        {
+            "id": "trav_033",
+            "word": "money",
+            "tamil": "பணம்",
+            "pronunciation": "MUN-ee",
+            "category": "general",
+            "sentences": [
+                "I need to exchange money.",
+                "Do you accept Indian money?"
+            ],
+            "sentencesTamil": [
+                "பணம் மாற்ற வேண்டும்.",
+                "இந்திய பணம் ஏற்றுக்கொள்கிறீர்களா?"
+            ]
+        },
+        {
+            "id": "trav_034",
+            "word": "WiFi",
+            "tamil": "வைஃபை",
+            "pronunciation": "WY-fy",
+            "category": "general",
+            "sentences": [
+                "Is there WiFi?",
+                "What is the WiFi password?"
+            ],
+            "sentencesTamil": [
+                "வைஃபை உள்ளதா?",
+                "வைஃபை பாஸ்வர்ட் என்ன?"
+            ]
+        },
+        {
+            "id": "trav_035",
+            "word": "emergency",
+            "tamil": "அவசரம்",
+            "pronunciation": "i-MUR-jen-see",
+            "category": "general",
+            "sentences": [
+                "This is an emergency.",
+                "What is the emergency number?"
+            ],
+            "sentencesTamil": [
+                "இது அவசரம்.",
+                "அவசர எண் என்ன?"
+            ]
+        }
+    ]
+}

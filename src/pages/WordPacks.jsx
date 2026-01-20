@@ -5,14 +5,14 @@ import { getPackStats } from '../utils/spacedRepetition'
 
 // Import word packs
 import officePack from '../data/wordpacks/office.json'
+import hospitalPack from '../data/wordpacks/hospital.json'
+import shoppingPack from '../data/wordpacks/shopping.json'
+import travelPack from '../data/wordpacks/travel.json'
 
-const wordPacks = [officePack]
+const wordPacks = [officePack, hospitalPack, shoppingPack, travelPack]
 
 // Future packs (shown as coming soon)
 const futurePacks = [
-  { id: 'hospital', name: 'Hospital', nameTamil: 'மருத்துவமனை', icon: '🏥', totalWords: 200, comingSoon: true },
-  { id: 'shopping', name: 'Shopping', nameTamil: 'கடை', icon: '🛒', totalWords: 150, comingSoon: true },
-  { id: 'travel', name: 'Travel', nameTamil: 'பயணம்', icon: '✈️', totalWords: 200, comingSoon: true },
   { id: 'restaurant', name: 'Restaurant', nameTamil: 'உணவகம்', icon: '🍽️', totalWords: 100, comingSoon: true },
   { id: 'daily', name: 'Daily Life', nameTamil: 'தினசரி', icon: '👋', totalWords: 300, comingSoon: true }
 ]

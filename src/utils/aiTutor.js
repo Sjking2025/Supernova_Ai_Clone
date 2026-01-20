@@ -281,6 +281,32 @@ class AITutor {
         return errors
     }
 
+    // Check grammar inline - returns array of error positions for highlighting
+    checkGrammarInline(input) {
+        const errors = []
+        const lowercaseInput = input.toLowerCase()
+
+        for (const [mistake, correction] of Object.entries(commonMistakes)) {
+            let startIndex = 0
+            let index
+
+            while ((index = lowercaseInput.indexOf(mistake, startIndex)) !== -1) {
+                errors.push({
+                    start: index,
+                    end: index + mistake.length,
+                    mistake,
+                    correct: correction.correct,
+                    explanation: correction.explanation,
+                    rule: correction.rule
+                })
+                startIndex = index + 1
+            }
+        }
+
+        // Sort by position
+        return errors.sort((a, b) => a.start - b.start)
+    }
+
     // Generate correction response
     generateCorrectionResponse(errors) {
         if (errors.length === 0) return ''

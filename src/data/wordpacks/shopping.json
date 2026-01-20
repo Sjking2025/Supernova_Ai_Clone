@@ -1,0 +1,542 @@
+{
+    "id": "shopping",
+    "name": "Shopping English",
+    "nameTamil": "கடை ஆங்கிலம்",
+    "icon": "🛒",
+    "description": "Essential words for shopping situations",
+    "descriptionTamil": "கடை சூழ்நிலைகளுக்கு அத்தியாவசிய சொற்கள்",
+    "totalWords": 35,
+    "categories": [
+        "buying",
+        "payment",
+        "clothes",
+        "general"
+    ],
+    "words": [
+        {
+            "id": "shop_001",
+            "word": "price",
+            "tamil": "விலை",
+            "pronunciation": "prys",
+            "category": "buying",
+            "sentences": [
+                "What is the price?",
+                "The price is too high."
+            ],
+            "sentencesTamil": [
+                "விலை என்ன?",
+                "விலை அதிகமாக உள்ளது."
+            ]
+        },
+        {
+            "id": "shop_002",
+            "word": "cost",
+            "tamil": "செலவு",
+            "pronunciation": "kost",
+            "category": "buying",
+            "sentences": [
+                "How much does it cost?",
+                "It costs 500 rupees."
+            ],
+            "sentencesTamil": [
+                "இது எவ்வளவு செலவாகும்?",
+                "இது 500 ரூபாய்."
+            ]
+        },
+        {
+            "id": "shop_003",
+            "word": "buy",
+            "tamil": "வாங்கு",
+            "pronunciation": "by",
+            "category": "buying",
+            "sentences": [
+                "I want to buy this.",
+                "Can I buy two?"
+            ],
+            "sentencesTamil": [
+                "இதை வாங்க விரும்புகிறேன்.",
+                "இரண்டு வாங்கலாமா?"
+            ]
+        },
+        {
+            "id": "shop_004",
+            "word": "sell",
+            "tamil": "விற்கு",
+            "pronunciation": "sel",
+            "category": "buying",
+            "sentences": [
+                "Do you sell this?",
+                "We don't sell that."
+            ],
+            "sentencesTamil": [
+                "இதை விற்கிறீர்களா?",
+                "அதை நாங்கள் விற்கவில்லை."
+            ]
+        },
+        {
+            "id": "shop_005",
+            "word": "discount",
+            "tamil": "தள்ளுபடி",
+            "pronunciation": "DIS-kownt",
+            "category": "buying",
+            "sentences": [
+                "Is there any discount?",
+                "I got a 20% discount."
+            ],
+            "sentencesTamil": [
+                "ஏதாவது தள்ளுபடி உள்ளதா?",
+                "20% தள்ளுபடி கிடைத்தது."
+            ]
+        },
+        {
+            "id": "shop_006",
+            "word": "offer",
+            "tamil": "சலுகை",
+            "pronunciation": "OF-er",
+            "category": "buying",
+            "sentences": [
+                "Any special offers?",
+                "There is a buy-one-get-one offer."
+            ],
+            "sentencesTamil": [
+                "ஏதாவது சிறப்பு சலுகை?",
+                "ஒன்று வாங்கினால் ஒன்று இலவசம் சலுகை உள்ளது."
+            ]
+        },
+        {
+            "id": "shop_007",
+            "word": "cash",
+            "tamil": "பணம்",
+            "pronunciation": "kash",
+            "category": "payment",
+            "sentences": [
+                "I will pay cash.",
+                "Do you accept cash?"
+            ],
+            "sentencesTamil": [
+                "பணமாக தருவேன்.",
+                "பணம் ஏற்றுக்கொள்கிறீர்களா?"
+            ]
+        },
+        {
+            "id": "shop_008",
+            "word": "card",
+            "tamil": "அட்டை",
+            "pronunciation": "kard",
+            "category": "payment",
+            "sentences": [
+                "Can I pay by card?",
+                "My card is not working."
+            ],
+            "sentencesTamil": [
+                "அட்டையில் பணம் கட்டலாமா?",
+                "என் அட்டை வேலை செய்யவில்லை."
+            ]
+        },
+        {
+            "id": "shop_009",
+            "word": "bill",
+            "tamil": "பில்",
+            "pronunciation": "bil",
+            "category": "payment",
+            "sentences": [
+                "Can I have the bill?",
+                "Here is your bill."
+            ],
+            "sentencesTamil": [
+                "பில் தருவீர்களா?",
+                "இதோ உங்கள் பில்."
+            ]
+        },
+        {
+            "id": "shop_010",
+            "word": "receipt",
+            "tamil": "ரசீது",
+            "pronunciation": "ri-SEET",
+            "category": "payment",
+            "sentences": [
+                "I need a receipt.",
+                "Please keep the receipt."
+            ],
+            "sentencesTamil": [
+                "எனக்கு ரசீது வேண்டும்.",
+                "ரசீதை வைத்துக்கொள்ளுங்கள்."
+            ]
+        },
+        {
+            "id": "shop_011",
+            "word": "change",
+            "tamil": "மீதி",
+            "pronunciation": "chaynj",
+            "category": "payment",
+            "sentences": [
+                "Here is your change.",
+                "Keep the change."
+            ],
+            "sentencesTamil": [
+                "இதோ உங்கள் மீதி.",
+                "மீதி வைத்துக்கொள்ளுங்கள்."
+            ]
+        },
+        {
+            "id": "shop_012",
+            "word": "size",
+            "tamil": "அளவு",
+            "pronunciation": "syz",
+            "category": "clothes",
+            "sentences": [
+                "What size do you need?",
+                "This size is too small."
+            ],
+            "sentencesTamil": [
+                "என்ன அளவு வேண்டும்?",
+                "இந்த அளவு மிகவும் சிறியது."
+            ]
+        },
+        {
+            "id": "shop_013",
+            "word": "color",
+            "tamil": "நிறம்",
+            "pronunciation": "KUL-er",
+            "category": "clothes",
+            "sentences": [
+                "Do you have other colors?",
+                "I like this color."
+            ],
+            "sentencesTamil": [
+                "வேறு நிறம் உள்ளதா?",
+                "இந்த நிறம் பிடித்திருக்கிறது."
+            ]
+        },
+        {
+            "id": "shop_014",
+            "word": "fit",
+            "tamil": "பொருத்தம்",
+            "pronunciation": "fit",
+            "category": "clothes",
+            "sentences": [
+                "Does it fit?",
+                "It fits perfectly."
+            ],
+            "sentencesTamil": [
+                "பொருத்தமாக இருக்கிறதா?",
+                "சரியாக பொருத்தம்."
+            ]
+        },
+        {
+            "id": "shop_015",
+            "word": "try",
+            "tamil": "முயற்சி",
+            "pronunciation": "try",
+            "category": "clothes",
+            "sentences": [
+                "Can I try this?",
+                "Try it on."
+            ],
+            "sentencesTamil": [
+                "இதை அணிந்து பார்க்கலாமா?",
+                "அணிந்து பாருங்கள்."
+            ]
+        },
+        {
+            "id": "shop_016",
+            "word": "exchange",
+            "tamil": "மாற்று",
+            "pronunciation": "eks-CHAYNJ",
+            "category": "general",
+            "sentences": [
+                "Can I exchange this?",
+                "Exchange is allowed within 7 days."
+            ],
+            "sentencesTamil": [
+                "இதை மாற்றலாமா?",
+                "7 நாட்களுக்குள் மாற்றலாம்."
+            ]
+        },
+        {
+            "id": "shop_017",
+            "word": "return",
+            "tamil": "திரும்ப கொடு",
+            "pronunciation": "ri-TURN",
+            "category": "general",
+            "sentences": [
+                "Can I return this?",
+                "I want to return this item."
+            ],
+            "sentencesTamil": [
+                "இதை திரும்ப கொடுக்கலாமா?",
+                "இந்த பொருளை திரும்ப கொடுக்க விரும்புகிறேன்."
+            ]
+        },
+        {
+            "id": "shop_018",
+            "word": "refund",
+            "tamil": "பணம் திரும்ப",
+            "pronunciation": "REE-fund",
+            "category": "general",
+            "sentences": [
+                "Can I get a refund?",
+                "Refund will take 3 days."
+            ],
+            "sentencesTamil": [
+                "பணம் திரும்ப பெறலாமா?",
+                "பணம் திரும்ப 3 நாட்கள் ஆகும்."
+            ]
+        },
+        {
+            "id": "shop_019",
+            "word": "quality",
+            "tamil": "தரம்",
+            "pronunciation": "KWOL-i-tee",
+            "category": "general",
+            "sentences": [
+                "Is this good quality?",
+                "The quality is excellent."
+            ],
+            "sentencesTamil": [
+                "இது நல்ல தரமா?",
+                "தரம் சிறப்பாக உள்ளது."
+            ]
+        },
+        {
+            "id": "shop_020",
+            "word": "expensive",
+            "tamil": "விலை உயர்ந்த",
+            "pronunciation": "ek-SPEN-siv",
+            "category": "buying",
+            "sentences": [
+                "This is too expensive.",
+                "Do you have something less expensive?"
+            ],
+            "sentencesTamil": [
+                "இது மிகவும் விலை உயர்ந்தது.",
+                "குறைந்த விலையில் உள்ளதா?"
+            ]
+        },
+        {
+            "id": "shop_021",
+            "word": "cheap",
+            "tamil": "மலிவான",
+            "pronunciation": "cheep",
+            "category": "buying",
+            "sentences": [
+                "This is cheap.",
+                "I want something cheap."
+            ],
+            "sentencesTamil": [
+                "இது மலிவானது.",
+                "மலிவான ஒன்று வேண்டும்."
+            ]
+        },
+        {
+            "id": "shop_022",
+            "word": "available",
+            "tamil": "கிடைக்கும்",
+            "pronunciation": "uh-VAY-luh-bul",
+            "category": "general",
+            "sentences": [
+                "Is this available?",
+                "It is not available now."
+            ],
+            "sentencesTamil": [
+                "இது கிடைக்குமா?",
+                "இப்போது கிடைக்காது."
+            ]
+        },
+        {
+            "id": "shop_023",
+            "word": "stock",
+            "tamil": "ஸ்டாக்",
+            "pronunciation": "stok",
+            "category": "general",
+            "sentences": [
+                "Is it in stock?",
+                "Out of stock."
+            ],
+            "sentencesTamil": [
+                "ஸ்டாக் உள்ளதா?",
+                "ஸ்டாக் இல்லை."
+            ]
+        },
+        {
+            "id": "shop_024",
+            "word": "order",
+            "tamil": "ஆர்டர்",
+            "pronunciation": "OR-der",
+            "category": "general",
+            "sentences": [
+                "I want to order this.",
+                "Your order is ready."
+            ],
+            "sentencesTamil": [
+                "இதை ஆர்டர் செய்ய விரும்புகிறேன்.",
+                "உங்கள் ஆர்டர் தயார்."
+            ]
+        },
+        {
+            "id": "shop_025",
+            "word": "delivery",
+            "tamil": "டெலிவரி",
+            "pronunciation": "di-LIV-er-ee",
+            "category": "general",
+            "sentences": [
+                "Is delivery available?",
+                "Delivery is free."
+            ],
+            "sentencesTamil": [
+                "டெலிவரி உள்ளதா?",
+                "டெலிவரி இலவசம்."
+            ]
+        },
+        {
+            "id": "shop_026",
+            "word": "bag",
+            "tamil": "பை",
+            "pronunciation": "bag",
+            "category": "general",
+            "sentences": [
+                "I need a bag.",
+                "No plastic bags."
+            ],
+            "sentencesTamil": [
+                "எனக்கு பை வேண்டும்.",
+                "பிளாஸ்டிக் பை இல்லை."
+            ]
+        },
+        {
+            "id": "shop_027",
+            "word": "brand",
+            "tamil": "பிராண்ட்",
+            "pronunciation": "brand",
+            "category": "general",
+            "sentences": [
+                "What brand is this?",
+                "I prefer this brand."
+            ],
+            "sentencesTamil": [
+                "இது என்ன பிராண்ட்?",
+                "இந்த பிராண்ட் பிடிக்கும்."
+            ]
+        },
+        {
+            "id": "shop_028",
+            "word": "new",
+            "tamil": "புதிய",
+            "pronunciation": "noo",
+            "category": "general",
+            "sentences": [
+                "Is this new?",
+                "This is a new product."
+            ],
+            "sentencesTamil": [
+                "இது புதியதா?",
+                "இது புதிய பொருள்."
+            ]
+        },
+        {
+            "id": "shop_029",
+            "word": "old",
+            "tamil": "பழைய",
+            "pronunciation": "ohld",
+            "category": "general",
+            "sentences": [
+                "This is old stock.",
+                "Do you have new ones?"
+            ],
+            "sentencesTamil": [
+                "இது பழைய ஸ்டாக்.",
+                "புதியது உள்ளதா?"
+            ]
+        },
+        {
+            "id": "shop_030",
+            "word": "fresh",
+            "tamil": "புதிது",
+            "pronunciation": "fresh",
+            "category": "general",
+            "sentences": [
+                "Is this fresh?",
+                "These vegetables are fresh."
+            ],
+            "sentencesTamil": [
+                "இது புதிதா?",
+                "இந்த காய்கறிகள் புதியவை."
+            ]
+        },
+        {
+            "id": "shop_031",
+            "word": "pack",
+            "tamil": "பேக்",
+            "pronunciation": "pak",
+            "category": "general",
+            "sentences": [
+                "Please pack this.",
+                "One pack of rice please."
+            ],
+            "sentencesTamil": [
+                "இதை பேக் செய்யுங்கள்.",
+                "ஒரு பேக் அரிசி தாருங்கள்."
+            ]
+        },
+        {
+            "id": "shop_032",
+            "word": "kilogram",
+            "tamil": "கிலோ",
+            "pronunciation": "KIL-oh-gram",
+            "category": "buying",
+            "sentences": [
+                "Give me one kilogram.",
+                "How much per kilogram?"
+            ],
+            "sentencesTamil": [
+                "ஒரு கிலோ தாருங்கள்.",
+                "கிலோ எவ்வளவு?"
+            ]
+        },
+        {
+            "id": "shop_033",
+            "word": "piece",
+            "tamil": "துண்டு",
+            "pronunciation": "pees",
+            "category": "buying",
+            "sentences": [
+                "Give me two pieces.",
+                "How much per piece?"
+            ],
+            "sentencesTamil": [
+                "இரண்டு துண்டு தாருங்கள்.",
+                "துண்டு எவ்வளவு?"
+            ]
+        },
+        {
+            "id": "shop_034",
+            "word": "dozen",
+            "tamil": "டஜன்",
+            "pronunciation": "DUZ-en",
+            "category": "buying",
+            "sentences": [
+                "One dozen eggs please.",
+                "How much per dozen?"
+            ],
+            "sentencesTamil": [
+                "ஒரு டஜன் முட்டை தாருங்கள்.",
+                "டஜன் எவ்வளவு?"
+            ]
+        },
+        {
+            "id": "shop_035",
+            "word": "total",
+            "tamil": "மொத்தம்",
+            "pronunciation": "TOH-tul",
+            "category": "payment",
+            "sentences": [
+                "What is the total?",
+                "The total is 1500 rupees."
+            ],
+            "sentencesTamil": [
+                "மொத்தம் எவ்வளவு?",
+                "மொத்தம் 1500 ரூபாய்."
+            ]
+        }
+    ]
+}
