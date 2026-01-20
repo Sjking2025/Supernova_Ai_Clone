@@ -151,12 +151,12 @@ export default function Home() {
             <span className="text-xs text-slate-400 tamil">பயிற்சிகள்</span>
           </Link>
           <Link 
-            to="/vocabulary"
+            to="/wordpacks"
             className="glass-light rounded-xl p-4 card-hover flex flex-col items-center text-center"
           >
-            <span className="text-3xl mb-2">📝</span>
-            <span className="font-medium">Vocabulary</span>
-            <span className="text-xs text-slate-400 tamil">சொல்வளம்</span>
+            <span className="text-3xl mb-2">📚</span>
+            <span className="font-medium">Word Packs</span>
+            <span className="text-xs text-slate-400 tamil">சொல் தொகுப்புகள்</span>
           </Link>
         </div>
       </div>

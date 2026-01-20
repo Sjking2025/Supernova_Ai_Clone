@@ -1,0 +1,767 @@
+{
+    "id": "office",
+    "name": "Office English",
+    "nameTamil": "அலுவலக ஆங்கிலம்",
+    "icon": "🏢",
+    "description": "Essential words for workplace communication",
+    "descriptionTamil": "அலுவலக தொடர்புக்கு அத்தியாவசிய சொற்கள்",
+    "totalWords": 50,
+    "categories": [
+        "meetings",
+        "emails",
+        "phone",
+        "general"
+    ],
+    "words": [
+        {
+            "id": "off_001",
+            "word": "meeting",
+            "tamil": "கூட்டம்",
+            "pronunciation": "MEE-ting",
+            "category": "meetings",
+            "sentences": [
+                "We have a meeting at 10 AM.",
+                "Can you join the meeting?"
+            ],
+            "sentencesTamil": [
+                "காலை 10 மணிக்கு கூட்டம் இருக்கிறது.",
+                "நீங்கள் கூட்டத்தில் சேர முடியுமா?"
+            ]
+        },
+        {
+            "id": "off_002",
+            "word": "deadline",
+            "tamil": "கடைசி தேதி",
+            "pronunciation": "DED-line",
+            "category": "general",
+            "sentences": [
+                "The deadline is tomorrow.",
+                "Can we extend the deadline?"
+            ],
+            "sentencesTamil": [
+                "கடைசி தேதி நாளை.",
+                "கடைசி தேதியை நீட்டிக்க முடியுமா?"
+            ]
+        },
+        {
+            "id": "off_003",
+            "word": "email",
+            "tamil": "மின்னஞ்சல்",
+            "pronunciation": "EE-mail",
+            "category": "emails",
+            "sentences": [
+                "I will send you an email.",
+                "Please check your email."
+            ],
+            "sentencesTamil": [
+                "நான் உங்களுக்கு மின்னஞ்சல் அனுப்புவேன்.",
+                "உங்கள் மின்னஞ்சலை சரிபாருங்கள்."
+            ]
+        },
+        {
+            "id": "off_004",
+            "word": "schedule",
+            "tamil": "அட்டவணை",
+            "pronunciation": "SKED-jool",
+            "category": "meetings",
+            "sentences": [
+                "What is your schedule today?",
+                "Let me check my schedule."
+            ],
+            "sentencesTamil": [
+                "இன்று உங்கள் அட்டவணை என்ன?",
+                "என் அட்டவணையை சரிபார்க்கிறேன்."
+            ]
+        },
+        {
+            "id": "off_005",
+            "word": "project",
+            "tamil": "திட்டம்",
+            "pronunciation": "PROJ-ekt",
+            "category": "general",
+            "sentences": [
+                "This project is important.",
+                "I am working on a new project."
+            ],
+            "sentencesTamil": [
+                "இந்த திட்டம் முக்கியமானது.",
+                "நான் ஒரு புதிய திட்டத்தில் வேலை செய்கிறேன்."
+            ]
+        },
+        {
+            "id": "off_006",
+            "word": "report",
+            "tamil": "அறிக்கை",
+            "pronunciation": "ri-PORT",
+            "category": "general",
+            "sentences": [
+                "Please send me the report.",
+                "The report is ready."
+            ],
+            "sentencesTamil": [
+                "தயவுசெய்து அறிக்கையை அனுப்புங்கள்.",
+                "அறிக்கை தயாராக உள்ளது."
+            ]
+        },
+        {
+            "id": "off_007",
+            "word": "manager",
+            "tamil": "மேலாளர்",
+            "pronunciation": "MAN-uh-jer",
+            "category": "general",
+            "sentences": [
+                "I need to talk to my manager.",
+                "The manager approved it."
+            ],
+            "sentencesTamil": [
+                "நான் என் மேலாளரிடம் பேச வேண்டும்.",
+                "மேலாளர் அதை அங்கீகரித்தார்."
+            ]
+        },
+        {
+            "id": "off_008",
+            "word": "colleague",
+            "tamil": "சக ஊழியர்",
+            "pronunciation": "KOL-eeg",
+            "category": "general",
+            "sentences": [
+                "My colleague will help you.",
+                "I discussed it with my colleagues."
+            ],
+            "sentencesTamil": [
+                "என் சக ஊழியர் உங்களுக்கு உதவுவார்.",
+                "நான் என் சக ஊழியர்களுடன் விவாதித்தேன்."
+            ]
+        },
+        {
+            "id": "off_009",
+            "word": "presentation",
+            "tamil": "விளக்கக்காட்சி",
+            "pronunciation": "prez-en-TAY-shun",
+            "category": "meetings",
+            "sentences": [
+                "I have a presentation tomorrow.",
+                "Your presentation was excellent."
+            ],
+            "sentencesTamil": [
+                "நாளை எனக்கு விளக்கக்காட்சி இருக்கிறது.",
+                "உங்கள் விளக்கக்காட்சி சிறப்பாக இருந்தது."
+            ]
+        },
+        {
+            "id": "off_010",
+            "word": "approve",
+            "tamil": "அங்கீகரி",
+            "pronunciation": "uh-PROOV",
+            "category": "general",
+            "sentences": [
+                "Please approve this request.",
+                "The budget was approved."
+            ],
+            "sentencesTamil": [
+                "தயவுசெய்து இந்த கோரிக்கையை அங்கீகரியுங்கள்.",
+                "பட்ஜெட் அங்கீகரிக்கப்பட்டது."
+            ]
+        },
+        {
+            "id": "off_011",
+            "word": "urgent",
+            "tamil": "அவசரம்",
+            "pronunciation": "UR-jent",
+            "category": "emails",
+            "sentences": [
+                "This is urgent.",
+                "I have an urgent request."
+            ],
+            "sentencesTamil": [
+                "இது அவசரமானது.",
+                "எனக்கு ஒரு அவசர கோரிக்கை உள்ளது."
+            ]
+        },
+        {
+            "id": "off_012",
+            "word": "confirm",
+            "tamil": "உறுதிப்படுத்து",
+            "pronunciation": "kun-FURM",
+            "category": "emails",
+            "sentences": [
+                "Please confirm your attendance.",
+                "I confirm the meeting time."
+            ],
+            "sentencesTamil": [
+                "உங்கள் வருகையை உறுதிப்படுத்துங்கள்.",
+                "கூட்ட நேரத்தை உறுதிப்படுத்துகிறேன்."
+            ]
+        },
+        {
+            "id": "off_013",
+            "word": "discuss",
+            "tamil": "விவாதி",
+            "pronunciation": "dis-KUS",
+            "category": "meetings",
+            "sentences": [
+                "We need to discuss this.",
+                "Let's discuss it in the meeting."
+            ],
+            "sentencesTamil": [
+                "நாம் இதை விவாதிக்க வேண்டும்.",
+                "கூட்டத்தில் விவாதிப்போம்."
+            ]
+        },
+        {
+            "id": "off_014",
+            "word": "department",
+            "tamil": "துறை",
+            "pronunciation": "di-PART-ment",
+            "category": "general",
+            "sentences": [
+                "Which department do you work in?",
+                "Contact the HR department."
+            ],
+            "sentencesTamil": [
+                "நீங்கள் எந்த துறையில் வேலை செய்கிறீர்கள்?",
+                "HR துறையை தொடர்பு கொள்ளுங்கள்."
+            ]
+        },
+        {
+            "id": "off_015",
+            "word": "task",
+            "tamil": "பணி",
+            "pronunciation": "task",
+            "category": "general",
+            "sentences": [
+                "I have many tasks today.",
+                "This task is completed."
+            ],
+            "sentencesTamil": [
+                "இன்று எனக்கு பல பணிகள் உள்ளன.",
+                "இந்த பணி முடிந்தது."
+            ]
+        },
+        {
+            "id": "off_016",
+            "word": "feedback",
+            "tamil": "கருத்து",
+            "pronunciation": "FEED-bak",
+            "category": "general",
+            "sentences": [
+                "Please give me feedback.",
+                "Your feedback is valuable."
+            ],
+            "sentencesTamil": [
+                "தயவுசெய்து எனக்கு கருத்து தாருங்கள்.",
+                "உங்கள் கருத்து மதிப்புமிக்கது."
+            ]
+        },
+        {
+            "id": "off_017",
+            "word": "attend",
+            "tamil": "கலந்துகொள்",
+            "pronunciation": "uh-TEND",
+            "category": "meetings",
+            "sentences": [
+                "Will you attend the meeting?",
+                "I cannot attend today."
+            ],
+            "sentencesTamil": [
+                "நீங்கள் கூட்டத்தில் கலந்துகொள்வீர்களா?",
+                "இன்று என்னால் கலந்துகொள்ள முடியாது."
+            ]
+        },
+        {
+            "id": "off_018",
+            "word": "postpone",
+            "tamil": "ஒத்திவை",
+            "pronunciation": "pohst-POHN",
+            "category": "meetings",
+            "sentences": [
+                "Can we postpone the meeting?",
+                "The event was postponed."
+            ],
+            "sentencesTamil": [
+                "கூட்டத்தை ஒத்திவைக்கலாமா?",
+                "நிகழ்வு ஒத்திவைக்கப்பட்டது."
+            ]
+        },
+        {
+            "id": "off_019",
+            "word": "reschedule",
+            "tamil": "மறு அட்டவணை",
+            "pronunciation": "ree-SKED-jool",
+            "category": "meetings",
+            "sentences": [
+                "I need to reschedule our meeting.",
+                "Can we reschedule to tomorrow?"
+            ],
+            "sentencesTamil": [
+                "நான் நம் கூட்டத்தை மறு அட்டவணை செய்ய வேண்டும்.",
+                "நாளைக்கு மாற்றலாமா?"
+            ]
+        },
+        {
+            "id": "off_020",
+            "word": "available",
+            "tamil": "கிடைக்கும்",
+            "pronunciation": "uh-VAIL-uh-bul",
+            "category": "phone",
+            "sentences": [
+                "Are you available now?",
+                "I am available after 3 PM."
+            ],
+            "sentencesTamil": [
+                "நீங்கள் இப்போது கிடைப்பீர்களா?",
+                "மாலை 3 மணிக்கு பிறகு நான் கிடைப்பேன்."
+            ]
+        },
+        {
+            "id": "off_021",
+            "word": "attachment",
+            "tamil": "இணைப்பு",
+            "pronunciation": "uh-TACH-ment",
+            "category": "emails",
+            "sentences": [
+                "Please see the attachment.",
+                "I have attached the file."
+            ],
+            "sentencesTamil": [
+                "இணைப்பைப் பாருங்கள்.",
+                "கோப்பை இணைத்துள்ளேன்."
+            ]
+        },
+        {
+            "id": "off_022",
+            "word": "forward",
+            "tamil": "முன்அனுப்பு",
+            "pronunciation": "FOR-werd",
+            "category": "emails",
+            "sentences": [
+                "Please forward this email.",
+                "I will forward it to you."
+            ],
+            "sentencesTamil": [
+                "இந்த மின்னஞ்சலை முன்அனுப்புங்கள்.",
+                "நான் உங்களுக்கு முன்அனுப்புவேன்."
+            ]
+        },
+        {
+            "id": "off_023",
+            "word": "reply",
+            "tamil": "பதில்",
+            "pronunciation": "ri-PLY",
+            "category": "emails",
+            "sentences": [
+                "Please reply to this email.",
+                "I will reply soon."
+            ],
+            "sentencesTamil": [
+                "இந்த மின்னஞ்சலுக்கு பதில் அனுப்புங்கள்.",
+                "நான் விரைவில் பதிலளிப்பேன்."
+            ]
+        },
+        {
+            "id": "off_024",
+            "word": "update",
+            "tamil": "புதுப்பிப்பு",
+            "pronunciation": "UP-dayt",
+            "category": "general",
+            "sentences": [
+                "Please give me an update.",
+                "I will update you tomorrow."
+            ],
+            "sentencesTamil": [
+                "எனக்கு புதுப்பிப்பு கொடுங்கள்.",
+                "நாளை உங்களுக்கு புதுப்பிப்பு தருவேன்."
+            ]
+        },
+        {
+            "id": "off_025",
+            "word": "progress",
+            "tamil": "முன்னேற்றம்",
+            "pronunciation": "PROG-res",
+            "category": "general",
+            "sentences": [
+                "What is the progress?",
+                "We are making good progress."
+            ],
+            "sentencesTamil": [
+                "முன்னேற்றம் என்ன?",
+                "நாங்கள் நல்ல முன்னேற்றம் அடைந்து வருகிறோம்."
+            ]
+        },
+        {
+            "id": "off_026",
+            "word": "complete",
+            "tamil": "முடி",
+            "pronunciation": "kum-PLEET",
+            "category": "general",
+            "sentences": [
+                "When will you complete this?",
+                "The task is complete."
+            ],
+            "sentencesTamil": [
+                "இதை எப்போது முடிப்பீர்கள்?",
+                "பணி முடிந்தது."
+            ]
+        },
+        {
+            "id": "off_027",
+            "word": "submit",
+            "tamil": "சமர்ப்பி",
+            "pronunciation": "sub-MIT",
+            "category": "general",
+            "sentences": [
+                "Please submit the report.",
+                "I will submit it by Friday."
+            ],
+            "sentencesTamil": [
+                "அறிக்கையை சமர்ப்பியுங்கள்.",
+                "வெள்ளிக்கிழமைக்குள் சமர்ப்பிப்பேன்."
+            ]
+        },
+        {
+            "id": "off_028",
+            "word": "delegate",
+            "tamil": "ஒப்படை",
+            "pronunciation": "DEL-uh-gayt",
+            "category": "general",
+            "sentences": [
+                "I will delegate this task.",
+                "Please delegate some work."
+            ],
+            "sentencesTamil": [
+                "இந்த பணியை ஒப்படைப்பேன்.",
+                "சில வேலைகளை ஒப்படையுங்கள்."
+            ]
+        },
+        {
+            "id": "off_029",
+            "word": "priority",
+            "tamil": "முன்னுரிமை",
+            "pronunciation": "pry-OR-i-tee",
+            "category": "general",
+            "sentences": [
+                "This is high priority.",
+                "What are your priorities today?"
+            ],
+            "sentencesTamil": [
+                "இது அதிக முன்னுரிமை.",
+                "இன்று உங்கள் முன்னுரிமைகள் என்ன?"
+            ]
+        },
+        {
+            "id": "off_030",
+            "word": "clarify",
+            "tamil": "தெளிவுபடுத்து",
+            "pronunciation": "KLAR-uh-fy",
+            "category": "meetings",
+            "sentences": [
+                "Can you clarify this point?",
+                "Let me clarify."
+            ],
+            "sentencesTamil": [
+                "இந்த புள்ளியை தெளிவுபடுத்த முடியுமா?",
+                "நான் தெளிவுபடுத்துகிறேன்."
+            ]
+        },
+        {
+            "id": "off_031",
+            "word": "coordinate",
+            "tamil": "ஒருங்கிணை",
+            "pronunciation": "koh-OR-di-nayt",
+            "category": "general",
+            "sentences": [
+                "Please coordinate with the team.",
+                "I will coordinate the meeting."
+            ],
+            "sentencesTamil": [
+                "குழுவுடன் ஒருங்கிணையுங்கள்.",
+                "கூட்டத்தை ஒருங்கிணைப்பேன்."
+            ]
+        },
+        {
+            "id": "off_032",
+            "word": "assign",
+            "tamil": "ஒதுக்கு",
+            "pronunciation": "uh-SYN",
+            "category": "general",
+            "sentences": [
+                "I will assign this task to you.",
+                "Who is assigned to this?"
+            ],
+            "sentencesTamil": [
+                "இந்த பணியை உங்களுக்கு ஒதுக்குவேன்.",
+                "இதற்கு யார் ஒதுக்கப்பட்டுள்ளார்?"
+            ]
+        },
+        {
+            "id": "off_033",
+            "word": "review",
+            "tamil": "மதிப்பாய்வு",
+            "pronunciation": "ri-VYOO",
+            "category": "general",
+            "sentences": [
+                "Please review this document.",
+                "I will review it today."
+            ],
+            "sentencesTamil": [
+                "இந்த ஆவணத்தை மதிப்பாய்வு செய்யுங்கள்.",
+                "இன்று மதிப்பாய்வு செய்வேன்."
+            ]
+        },
+        {
+            "id": "off_034",
+            "word": "document",
+            "tamil": "ஆவணம்",
+            "pronunciation": "DOK-yoo-ment",
+            "category": "general",
+            "sentences": [
+                "Please send the document.",
+                "I am preparing the document."
+            ],
+            "sentencesTamil": [
+                "ஆவணத்தை அனுப்புங்கள்.",
+                "ஆவணத்தை தயாரித்துக்கொண்டிருக்கிறேன்."
+            ]
+        },
+        {
+            "id": "off_035",
+            "word": "client",
+            "tamil": "வாடிக்கையாளர்",
+            "pronunciation": "KLY-ent",
+            "category": "general",
+            "sentences": [
+                "The client is waiting.",
+                "I have a meeting with a client."
+            ],
+            "sentencesTamil": [
+                "வாடிக்கையாளர் காத்திருக்கிறார்.",
+                "வாடிக்கையாளருடன் கூட்டம் உள்ளது."
+            ]
+        },
+        {
+            "id": "off_036",
+            "word": "call",
+            "tamil": "அழைப்பு",
+            "pronunciation": "kawl",
+            "category": "phone",
+            "sentences": [
+                "I will give you a call.",
+                "Can I call you later?"
+            ],
+            "sentencesTamil": [
+                "நான் உங்களை அழைப்பேன்.",
+                "பின்னர் அழைக்கலாமா?"
+            ]
+        },
+        {
+            "id": "off_037",
+            "word": "busy",
+            "tamil": "பிஸியாக",
+            "pronunciation": "BIZ-ee",
+            "category": "phone",
+            "sentences": [
+                "I am busy right now.",
+                "Are you busy?"
+            ],
+            "sentencesTamil": [
+                "நான் இப்போது பிஸியாக இருக்கிறேன்.",
+                "நீங்கள் பிஸியா?"
+            ]
+        },
+        {
+            "id": "off_038",
+            "word": "hold",
+            "tamil": "நிறுத்து",
+            "pronunciation": "hohld",
+            "category": "phone",
+            "sentences": [
+                "Please hold for a moment.",
+                "Can you hold the line?"
+            ],
+            "sentencesTamil": [
+                "தயவுசெய்து ஒரு நிமிடம் நிறுத்துங்கள்.",
+                "லைனில் இருக்க முடியுமா?"
+            ]
+        },
+        {
+            "id": "off_039",
+            "word": "transfer",
+            "tamil": "மாற்று",
+            "pronunciation": "TRANS-fer",
+            "category": "phone",
+            "sentences": [
+                "I will transfer your call.",
+                "Please transfer the file."
+            ],
+            "sentencesTamil": [
+                "உங்கள் அழைப்பை மாற்றுகிறேன்.",
+                "கோப்பை மாற்றுங்கள்."
+            ]
+        },
+        {
+            "id": "off_040",
+            "word": "message",
+            "tamil": "செய்தி",
+            "pronunciation": "MES-ij",
+            "category": "phone",
+            "sentences": [
+                "Please leave a message.",
+                "I got your message."
+            ],
+            "sentencesTamil": [
+                "செய்தி விடுங்கள்.",
+                "உங்கள் செய்தி கிடைத்தது."
+            ]
+        },
+        {
+            "id": "off_041",
+            "word": "help",
+            "tamil": "உதவி",
+            "pronunciation": "help",
+            "category": "general",
+            "sentences": [
+                "Can you help me?",
+                "I need some help."
+            ],
+            "sentencesTamil": [
+                "எனக்கு உதவ முடியுமா?",
+                "எனக்கு சில உதவி தேவை."
+            ]
+        },
+        {
+            "id": "off_042",
+            "word": "support",
+            "tamil": "ஆதரவு",
+            "pronunciation": "suh-PORT",
+            "category": "general",
+            "sentences": [
+                "Thank you for your support.",
+                "I need your support."
+            ],
+            "sentencesTamil": [
+                "உங்கள் ஆதரவுக்கு நன்றி.",
+                "உங்கள் ஆதரவு தேவை."
+            ]
+        },
+        {
+            "id": "off_043",
+            "word": "issue",
+            "tamil": "பிரச்சனை",
+            "pronunciation": "ISH-oo",
+            "category": "general",
+            "sentences": [
+                "There is an issue.",
+                "We need to solve this issue."
+            ],
+            "sentencesTamil": [
+                "ஒரு பிரச்சனை உள்ளது.",
+                "இந்த பிரச்சனையை தீர்க்க வேண்டும்."
+            ]
+        },
+        {
+            "id": "off_044",
+            "word": "solve",
+            "tamil": "தீர்",
+            "pronunciation": "solv",
+            "category": "general",
+            "sentences": [
+                "Let's solve this problem.",
+                "I will solve it."
+            ],
+            "sentencesTamil": [
+                "இந்த பிரச்சனையை தீர்ப்போம்.",
+                "நான் தீர்ப்பேன்."
+            ]
+        },
+        {
+            "id": "off_045",
+            "word": "agree",
+            "tamil": "ஒப்புக்கொள்",
+            "pronunciation": "uh-GREE",
+            "category": "meetings",
+            "sentences": [
+                "I agree with you.",
+                "Do you agree?"
+            ],
+            "sentencesTamil": [
+                "நான் உங்களுடன் ஒப்புக்கொள்கிறேன்.",
+                "நீங்கள் ஒப்புக்கொள்கிறீர்களா?"
+            ]
+        },
+        {
+            "id": "off_046",
+            "word": "disagree",
+            "tamil": "மறு",
+            "pronunciation": "dis-uh-GREE",
+            "category": "meetings",
+            "sentences": [
+                "I respectfully disagree.",
+                "We disagree on this point."
+            ],
+            "sentencesTamil": [
+                "நான் மரியாதையுடன் மறுக்கிறேன்.",
+                "இந்த புள்ளியில் நாங்கள் வேறுபடுகிறோம்."
+            ]
+        },
+        {
+            "id": "off_047",
+            "word": "suggest",
+            "tamil": "பரிந்துரை",
+            "pronunciation": "sug-JEST",
+            "category": "meetings",
+            "sentences": [
+                "I suggest we try this.",
+                "What do you suggest?"
+            ],
+            "sentencesTamil": [
+                "இதை முயற்சிக்க பரிந்துரைக்கிறேன்.",
+                "நீங்கள் என்ன பரிந்துரைக்கிறீர்கள்?"
+            ]
+        },
+        {
+            "id": "off_048",
+            "word": "appreciate",
+            "tamil": "பாராட்டு",
+            "pronunciation": "uh-PREE-shee-ayt",
+            "category": "general",
+            "sentences": [
+                "I appreciate your help.",
+                "We appreciate your work."
+            ],
+            "sentencesTamil": [
+                "உங்கள் உதவியை பாராட்டுகிறேன்.",
+                "உங்கள் வேலையை பாராட்டுகிறோம்."
+            ]
+        },
+        {
+            "id": "off_049",
+            "word": "apologize",
+            "tamil": "மன்னிப்பு கேள்",
+            "pronunciation": "uh-POL-uh-jyz",
+            "category": "general",
+            "sentences": [
+                "I apologize for the delay.",
+                "I apologize for the mistake."
+            ],
+            "sentencesTamil": [
+                "தாமதத்திற்கு மன்னிப்பு கேட்கிறேன்.",
+                "தவறுக்கு மன்னிப்பு கேட்கிறேன்."
+            ]
+        },
+        {
+            "id": "off_050",
+            "word": "remind",
+            "tamil": "நினைவூட்டு",
+            "pronunciation": "ri-MYND",
+            "category": "general",
+            "sentences": [
+                "Please remind me tomorrow.",
+                "I will remind you."
+            ],
+            "sentencesTamil": [
+                "நாளை எனக்கு நினைவூட்டுங்கள்.",
+                "நான் உங்களுக்கு நினைவூட்டுவேன்."
+            ]
+        }
+    ]
+}

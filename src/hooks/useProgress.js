@@ -15,6 +15,7 @@ const defaultProgress = {
     strengths: [],
     practiceHistory: [],
     achievements: [],
+    wordReviews: {}, // SRS data for each word
     settings: {
         speechRate: 0.8,
         showTamilFirst: true,
@@ -33,7 +34,7 @@ export function useProgress() {
         async function loadProgress() {
             try {
                 const data = await getProgress()
-                setProgress(data)
+                setProgress({ ...defaultProgress, ...data })
             } catch (error) {
                 console.error('Error loading progress:', error)
             } finally {
@@ -67,6 +68,14 @@ export function useProgress() {
         return result
     }, [])
 
+    // Update progress directly (for SRS, etc.)
+    const updateProgress = useCallback(async (updates) => {
+        const updated = { ...progress, ...updates }
+        await saveProgress(updated)
+        setProgress(updated)
+        return updated
+    }, [progress])
+
     // Update settings
     const updateSettings = useCallback(async (newSettings) => {
         const updated = {
@@ -97,8 +106,10 @@ export function useProgress() {
         levelProgress,
         earnXP,
         finishLesson,
+        updateProgress,
         updateSettings,
         isLessonCompleted,
         isLessonInProgress
     }
 }
+
